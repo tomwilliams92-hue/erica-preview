@@ -1,0 +1,396 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>LaserHQ: what Tom needs, and the team's thoughts on Erica</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#1A1A1A;--body:#4A4640;--paper:#FFFFFF;--off:#F5F3EF;--rule:#E2DED8;
+  --accent:#3D3A7A;--accent-soft:#ECEBF4;--green:#3B6B4E;--green-soft:#E8F0EA;
+  --amber:#8A6A10;--amber-soft:#FBF3DC;--red:#B3261E;--red-soft:#FBE9E7;
+  --type:"Zen Kaku Gothic New",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--off);color:var(--ink);font-family:var(--type);font-size:19px;line-height:1.5}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+header.top{background:var(--paper);border-bottom:1px solid var(--rule)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:14px;padding-bottom:14px}
+header.top img{height:46px;width:auto;display:block}
+header.top span{font-size:15px;color:var(--body);font-weight:700}
+.hero{padding:40px 0 8px}
+.eyebrow{font-size:14px;letter-spacing:.14em;text-transform:uppercase;font-weight:900;color:var(--accent)}
+h1{font-size:44px;line-height:1.1;font-weight:900;margin:10px 0 14px;text-wrap:balance}
+h1 .dot,h2 .dot{color:var(--accent)}
+.lead{font-size:21px;color:var(--body);margin:0 0 6px;max-width:640px}
+.who{margin:26px 0 6px}
+.who p{font-size:17px;font-weight:700;margin:0 0 10px}
+.who .btns{display:flex;gap:12px;flex-wrap:wrap}
+.whob{font:inherit;font-size:21px;font-weight:900;padding:14px 28px;min-height:58px;border-radius:999px;border:2px solid var(--rule);background:var(--paper);color:var(--ink);cursor:pointer}
+.whob[aria-pressed="true"][data-who="Helen"]{background:var(--accent);border-color:var(--accent);color:#fff}
+.whob[aria-pressed="true"][data-who="Vic"]{background:var(--green);border-color:var(--green);color:#fff}
+.whob[aria-pressed="true"]:before{content:"✓ "}
+.safe{display:flex;gap:12px;align-items:flex-start;margin:22px 0 0;padding:14px 18px;background:var(--paper);border:2px solid var(--rule);border-left:6px solid var(--red);border-radius:12px;font-size:17px}
+.safe b{display:block;font-size:18px}
+.safe .ic{flex:none;width:28px;height:28px;margin-top:2px}
+h2{font-size:34px;font-weight:900;line-height:1.15;margin:52px 0 6px;text-wrap:balance}
+.sub{font-size:18px;color:var(--body);margin:0 0 16px}
+.grp{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;font-size:22px;font-weight:900;margin:30px 0 12px;padding-bottom:8px;border-bottom:3px solid var(--ink)}
+.grp small{font-size:16px;font-weight:700;color:var(--red)}
+.card{background:var(--paper);border:1px solid var(--rule);border-radius:16px;padding:20px 20px 18px;margin:0 0 14px}
+.card[hidden]{display:none}
+.ch{display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:start}
+.num{width:42px;height:42px;border-radius:50%;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;font-size:19px;font-weight:900}
+.urg .num{background:var(--red);color:#fff}
+.ct{font-size:23px;font-weight:900;line-height:1.25;margin:4px 0 4px;text-wrap:balance}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin:2px 0 6px}
+.tag{font-size:14px;font-weight:900;padding:2px 10px;border-radius:999px;background:var(--accent-soft);color:var(--accent)}
+.tag.v{background:var(--green-soft);color:var(--green)}
+.why{font-size:17px;color:var(--body);margin:0}
+.why i{font-style:normal;font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;font-weight:900;color:var(--accent);margin-right:8px}
+ol.how{margin:14px 0 0;padding:14px 16px 14px 44px;background:var(--off);border-radius:12px;font-size:18px}
+ol.how li{margin:0 0 6px;padding-left:4px}
+ol.how li:last-child{margin-bottom:0}
+ol.how li::marker{font-weight:900;color:var(--accent)}
+ol.how b{font-weight:900}
+.ans{margin:16px 0 0}
+.chips{display:flex;gap:10px;flex-wrap:wrap}
+.chips[hidden]{display:none}
+.chip{font:inherit;font-size:18px;font-weight:900;min-height:54px;padding:10px 20px;border-radius:999px;border:2px solid var(--rule);background:var(--paper);color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;gap:8px}
+.chip .d{width:14px;height:14px;border-radius:50%;flex:none}
+.chip.g .d{background:var(--green)} .chip.a .d{background:#D4A21C} .chip.r .d{background:var(--red)} .chip.n .d{background:var(--accent)}
+.chip[aria-pressed="true"].g{background:var(--green);border-color:var(--green);color:#fff}
+.chip[aria-pressed="true"].a{background:var(--amber-soft);border-color:#D4A21C;color:var(--ink)}
+.chip[aria-pressed="true"].r{background:var(--red);border-color:var(--red);color:#fff}
+.chip[aria-pressed="true"].n{background:var(--accent);border-color:var(--accent);color:#fff}
+.chip[aria-pressed="true"] .d{background:#fff}
+.chip[aria-pressed="true"].a .d{background:#D4A21C}
+.by{display:none;align-items:center;gap:10px;margin:12px 0 0;font-size:18px;font-weight:700}
+.by.on{display:flex}
+.by input{font:inherit;font-size:18px;padding:10px 12px;min-height:50px;border:2px solid var(--rule);border-radius:10px;background:var(--paper);color:var(--ink)}
+.picks{margin:14px 0 0}
+.picks p{font-size:16px;font-weight:700;margin:0 0 8px;color:var(--body)}
+textarea,input.txt{width:100%;font:inherit;font-size:18px;padding:12px 14px;border:2px solid var(--rule);border-radius:12px;background:var(--paper);color:var(--ink);margin-top:12px}
+textarea{min-height:64px;resize:vertical}
+textarea:focus,input:focus{outline:3px solid var(--accent-soft);border-color:var(--accent)}
+.q{display:grid;gap:12px}
+.q .ct{font-size:21px;margin:0}
+.q .eg{font-size:16px;color:var(--body);margin:-6px 0 0}
+.rag{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 0}
+.rag span{display:inline-flex;align-items:center;gap:6px;font-size:15px;font-weight:700;padding:4px 10px;border-radius:999px;background:var(--off)}
+.rag span:before{content:"";width:12px;height:12px;border-radius:50%;background:var(--c)}
+.send{background:var(--paper);border:2px solid var(--accent);border-radius:18px;padding:24px 20px;margin:44px 0 30px}
+.send h2{margin:0 0 6px;font-size:30px}
+.send label{display:block;font-size:17px;font-weight:700;margin:16px 0 0}
+.send label input{margin-top:6px}
+.go{font:inherit;font-size:22px;font-weight:900;width:100%;min-height:62px;margin:20px 0 0;border:0;border-radius:14px;background:var(--accent);color:#fff;cursor:pointer}
+.go:disabled{opacity:.6;cursor:wait}
+.status{font-size:18px;font-weight:700;margin:14px 0 0;min-height:1em}
+.status.ok{color:var(--green)} .status.bad{color:var(--red)}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.bar{position:sticky;bottom:0;z-index:5;background:rgba(255,255,255,.97);border-top:1px solid var(--rule)}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+.prog{flex:1;min-width:0}
+.prog b{font-size:17px}
+.track{height:10px;border-radius:999px;background:var(--off);margin-top:6px;overflow:hidden}
+.track i{display:block;height:100%;width:0;background:var(--green);border-radius:999px;transition:width .3s}
+.bar a{flex:none;font-size:17px;font-weight:900;color:#fff;background:var(--accent);text-decoration:none;padding:12px 18px;border-radius:12px;min-height:48px;display:inline-flex;align-items:center}
+.showall{font:inherit;font-size:16px;font-weight:700;background:none;border:0;color:var(--accent);text-decoration:underline;cursor:pointer;padding:6px 0;margin-top:8px}
+footer{font-size:15px;color:var(--body);padding:10px 0 40px}
+button:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+@media (max-width:600px){
+  body{font-size:18px}
+  h1{font-size:34px}
+  h2{font-size:28px}
+  .lead{font-size:19px}
+  .card{padding:16px 14px}
+  .ch{grid-template-columns:38px 1fr;gap:10px}
+  .num{width:36px;height:36px;font-size:17px}
+  .ct{font-size:21px}
+  ol.how{padding-left:36px;font-size:17px}
+  .chip{font-size:17px;padding:10px 16px;flex:1 1 auto;justify-content:center}
+  header.top img{height:38px}
+  header.top span{font-size:13px}
+  .bar a{font-size:16px;padding:10px 14px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><img src="laserhq-logo.png" alt="LaserHQ" width="360" height="187"><span>From Tom at Tomoni</span></div></header>
+
+<main class="wrap">
+  <section class="hero">
+    <div class="eyebrow">For Helen and Vic</div>
+    <h1>What I need, and what the team thinks<span class="dot">.</span></h1>
+    <p class="lead">Two parts. Tap your answers, then press <b>Send to Tom</b> at the bottom. Your answers stay here if you come back later.</p>
+
+    <div class="who">
+      <p>Who's answering?</p>
+      <div class="btns">
+        <button type="button" class="whob" data-who="Helen" aria-pressed="false">I'm Helen</button>
+        <button type="button" class="whob" data-who="Vic" aria-pressed="false">I'm Vic</button>
+      </div>
+    </div>
+
+    <div class="safe">
+      <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="#B3261E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+      <div><b>No passwords or card details on this page.</b>Logins are made for tom@laserhq.co.uk, so nobody has to share theirs.</div>
+    </div>
+  </section>
+
+  <h2>Part 1: What I need<span class="dot">.</span></h2>
+  <p class="sub" data-subtitle>Each one says why, and how to do it.</p>
+  <div id="need"></div>
+  <button type="button" class="showall" data-showall hidden>Show everyone's list</button>
+
+  <h2>Part 2: Erica, with the admin team<span class="dot">.</span></h2>
+  <p class="sub">Go through these together. Tap <b>Yes</b>, <b>Not sure</b> or <b>No</b>. Nothing gets built from this yet. It shows me what to change.</p>
+  <div id="team"></div>
+
+  <section class="send" id="send">
+    <h2>Send to Tom<span class="dot">.</span></h2>
+    <p class="sub" style="margin:0">You can change answers and send again at any time.</p>
+    <label>Your email, so I can reply (optional)
+      <input class="txt" type="email" id="email" autocomplete="email" placeholder="name@laserhq.co.uk">
+    </label>
+    <div class="hp" aria-hidden="true"><label>Leave this empty <input type="text" id="hp" tabindex="-1" autocomplete="off"></label></div>
+    <button type="button" class="go" id="go">Send to Tom</button>
+    <p class="status" id="status" role="status" aria-live="polite"></p>
+  </section>
+  <footer>Questions? Message Tom on WhatsApp any time.</footer>
+</main>
+
+<div class="bar"><div class="wrap">
+  <div class="prog"><b id="progt">0 answered</b><div class="track"><i id="progi"></i></div></div>
+  <a href="#send">Send to Tom ↓</a>
+</div></div>
+
+<script>
+// Answers are saved to Tom's Google Sheet through this web address. Until it is set, Send opens an email instead.
+const ENDPOINT = '';
+const KEY = 'lhq-answers-v1';
+
+const NEED = [
+  { n: 1, urg: 1, who: ['Vic'], t: 'A LaserHQ Google login for Tom', why: 'Erica’s accounts are then LaserHQ’s, not mine.',
+    how: ['Open <b>admin.google.com</b> and add a new user: <b>Tom Williams</b>, <b>tom@laserhq.co.uk</b>.',
+          'Choose to <b>email the sign-in details</b> to <b>tom@withtomoni.com</b>. Then nobody has to pass a password on.',
+          'Tap <b>Done</b> below.'] },
+  { n: 2, urg: 1, who: ['Helen'], t: 'A company card on each billing page', why: 'Running costs bill LaserHQ directly, not through me.',
+    how: ['I send you a link for each account: Google, Supabase and the AI.',
+          'Open each link and add the LaserHQ business card. About 2 minutes each.',
+          'Please never send card details on WhatsApp or on this page.'] },
+  { n: 3, urg: 1, who: ['Helen'], t: 'Meta: Tom as admin, plus company papers', why: 'Meta must check LaserHQ before Erica sees messages.',
+    how: ['Open <b>business.facebook.com</b>, then <b>Settings</b>, then <b>People</b>, then <b>Add</b>.',
+          'Add <b>tom@laserhq.co.uk</b> with <b>full control</b>.',
+          'Have ready: the company number, the registered address, and a recent utility bill or bank statement in LaserHQ’s name. Meta’s check takes a few weeks, so the sooner the better.'] },
+  { n: 4, urg: 1, who: ['Vic'], t: 'The five clinic email addresses', why: 'Each clinic’s enquiries then land in Erica.',
+    how: ['Type the five addresses in the box below.',
+          'Say if each one is its own inbox that someone signs in to, or if they all go to one place.'] },
+  { n: 5, urg: 1, who: ['Vic'], t: 'One real email from the contact form', why: 'To test the website form exactly as it arrives.',
+    how: ['Find a recent email that came from the website contact form.',
+          'Forward it, as it is, to <b>tom@withtomoni.com</b>.'] },
+  { n: 6, who: ['Vic'], t: 'A yes on the prices and aftercare', why: 'Only your approved answers get “Ready to send”.',
+    how: ['I send you the list of prices and answers Erica uses.',
+          'Mark anything that’s wrong or out of date.',
+          'Tap <b>Done</b> when it’s right.'] },
+  { n: 7, who: ['Vic'], t: 'The saved reply templates', why: 'Erica then writes the way your team already does.',
+    how: ['Copy the saved replies the team use now.',
+          'Email them to <b>tom@withtomoni.com</b>. Screenshots are fine.'] },
+  { n: 8, who: ['Helen'], t: 'How long to keep client photos', why: 'Photos can be health data. We suggest 90 days.',
+    how: ['Pick one below. After that time, photos clients send are deleted from Erica.'],
+    picks: ['30 days', '90 days (suggested)', '6 months'] },
+  { n: 9, who: ['Vic'], t: 'Which WhatsApp numbers clients use', why: 'Messages then reach the right clinic.',
+    how: ['Type each number and its clinic in the box below.',
+          'Or say if it’s one number for everything.'] },
+  { n: 10, who: ['Helen', 'Vic'], t: 'Erica’s web address: inbox.laserhq.co.uk', why: 'One setting in Shopify, so it’s a LaserHQ address.',
+    how: ['In Shopify, go to <b>Settings</b>, then <b>Users</b>, then <b>Add staff</b>.',
+          'Add <b>tom@laserhq.co.uk</b> and tick <b>Domains</b>.',
+          'If the web address was bought somewhere else (not Shopify), just say where in the box below.'] },
+  { n: 11, who: ['Vic'], t: 'The team list', why: 'Everyone gets a login and signs their own messages.',
+    how: ['For each person: full name, work email, which clinic, and <b>management</b>, <b>admin</b> or <b>therapist</b>.',
+          'Type it below, or email it to <b>tom@withtomoni.com</b>.'] },
+  { n: 12, who: ['Vic'], t: 'Who checks Erica, and when', why: 'No draft sits waiting, evenings and weekends too.',
+    how: ['Say who checks Erica each day at each clinic.',
+          'Say who covers evenings and weekends.'] },
+];
+
+const TEAM = [
+  { id: 'q1', t: 'Every enquiry from all five clinics in one list. Would that help?' },
+  { id: 'q2', t: 'A colour on every enquiry. Is it clear?', rag: 1 },
+  { id: 'q3', t: 'Erica writes a draft, and one of you checks it before it sends. Happy with that?' },
+  { id: 'q4', t: 'Not booked after 48 hours? Erica gets a “still interested?” message ready for you. Yes?' },
+  { id: 'q5', t: 'Erica starts from your own saved replies, so it sounds like you. Yes?' },
+  { id: 'q6', t: 'Everyone has their own login and signs their own messages. Yes?' },
+  { id: 'q7', t: 'Out of hours, clients get an instant “thanks, we’ll reply in the morning”. Yes?' },
+  { id: 'q8', t: 'A short Monday email to management: enquiries, bookings, anything missed. Useful?' },
+];
+
+let S = { who: '', need: {}, team: {}, email: '', sent: '' };
+try { S = Object.assign(S, JSON.parse(localStorage.getItem(KEY) || '{}')); } catch (e) {}
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
+const $ = (s, el = document) => el.querySelector(s);
+const $$ = (s, el = document) => [...el.querySelectorAll(s)];
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+let showAll = false;
+
+const ANS = [['done', 'g', 'Done'], ['by', 'a', 'Will do by…'], ['stuck', 'r', 'Stuck, or a question']];
+
+function needCard(it) {
+  const a = S.need[it.n] || {};
+  return `<article class="card${it.urg ? ' urg' : ''}" data-n="${it.n}">
+    <div class="ch"><div class="num">${it.n}</div><div>
+      <h3 class="ct">${it.t}</h3>
+      <div class="tags">${it.who.map(w => `<span class="tag${w === 'Vic' ? ' v' : ''}">${w}</span>`).join('')}</div>
+      <p class="why"><i>Why</i>${it.why}</p>
+    </div></div>
+    <ol class="how">${it.how.map(h => `<li>${h}</li>`).join('')}</ol>
+    ${it.picks ? `<div class="picks"><p>Keep photos for:</p><div class="chips">${it.picks.map(p =>
+      `<button type="button" class="chip n" data-pick="${esc(p)}" aria-pressed="${a.pick === p}"><span class="d"></span>${p}</button>`).join('')}</div></div>` : ''}
+    <div class="ans">
+      <div class="chips"${it.picks ? ' hidden' : ''}>${ANS.map(([k, c, l]) => `<button type="button" class="chip ${c}" data-a="${k}" aria-pressed="${a.a === k}"><span class="d"></span>${l}</button>`).join('')}</div>
+      <label class="by${a.a === 'by' ? ' on' : ''}">By <input type="date" data-by value="${esc(a.by || '')}"></label>
+      <textarea data-note rows="2" placeholder="Anything to add? (No passwords or card details.)">${esc(a.note || '')}</textarea>
+    </div>
+  </article>`;
+}
+
+function renderNeed() {
+  const box = $('#need');
+  const mine = it => showAll || !S.who || it.who.includes(S.who);
+  const grp = (title, small, list) => list.length ? `<div class="grp">${title}${small ? ` <small>${small}</small>` : ''}</div>${list.map(needCard).join('')}` : '';
+  const vis = NEED.filter(mine);
+  box.innerHTML = grp('Before the test week', 'the test week waits on these', vis.filter(i => i.urg)) + grp('Before going live', '', vis.filter(i => !i.urg));
+  $('[data-subtitle]').textContent = S.who && !showAll
+    ? `${S.who}, these ${vis.length} are yours. Each one says why, and how to do it.`
+    : 'Each one says why, and how to do it.';
+  const sa = $('[data-showall]');
+  sa.hidden = !S.who;
+  sa.textContent = showAll ? `Show only ${S.who}’s list` : 'Show everyone’s list';
+  $$('.card', box).forEach(card => {
+    const n = card.dataset.n, get = () => (S.need[n] = S.need[n] || {});
+    $$('[data-a]', card).forEach(b => b.addEventListener('click', () => {
+      const a = get(); a.a = a.a === b.dataset.a ? '' : b.dataset.a;
+      $$('[data-a]', card).forEach(x => x.setAttribute('aria-pressed', x.dataset.a === a.a));
+      $('.by', card).classList.toggle('on', a.a === 'by');
+      if (a.a === 'by') $('[data-by]', card).focus();
+      save(); progress();
+    }));
+    $$('[data-pick]', card).forEach(b => b.addEventListener('click', () => {
+      const a = get(); a.pick = a.pick === b.dataset.pick ? '' : b.dataset.pick;
+      $$('[data-pick]', card).forEach(x => x.setAttribute('aria-pressed', x.dataset.pick === a.pick));
+      save(); progress();
+    }));
+    $('[data-by]', card).addEventListener('change', e => { get().by = e.target.value; save(); });
+    $('[data-note]', card).addEventListener('input', e => { get().note = e.target.value; save(); });
+  });
+}
+
+function renderTeam() {
+  const box = $('#team');
+  const YN = [['yes', 'g', 'Yes'], ['unsure', 'a', 'Not sure'], ['no', 'r', 'No']];
+  box.innerHTML = TEAM.map((q, i) => {
+    const a = S.team[q.id] || {};
+    return `<article class="card q" data-q="${q.id}">
+      <div class="ch"><div class="num">${i + 1}</div><div>
+        <h3 class="ct">${q.t}</h3>
+        ${q.rag ? `<div class="rag"><span style="--c:#B3261E">Red: new, needs a reply</span><span style="--c:#D4A21C">Amber: in progress</span><span style="--c:#3B6B4E">Green: booked</span></div>` : ''}
+      </div></div>
+      <div class="chips">${YN.map(([k, c, l]) => `<button type="button" class="chip ${c}" data-a="${k}" aria-pressed="${a.a === k}"><span class="d"></span>${l}</button>`).join('')}</div>
+      <textarea data-note rows="1" placeholder="Why? (optional)">${esc(a.note || '')}</textarea>
+    </article>`;
+  }).join('') + `
+    <article class="card q" data-q="more"><h3 class="ct">What else would you want Erica to do?</h3>
+      <textarea data-free rows="3" placeholder="Anything at all">${esc((S.team.more || {}).note || '')}</textarea></article>
+    <article class="card q" data-q="change"><h3 class="ct">What would you change?</h3>
+      <textarea data-free rows="3" placeholder="Anything at all">${esc((S.team.change || {}).note || '')}</textarea></article>
+    <article class="card q" data-q="there"><h3 class="ct">Who went through this?</h3>
+      <textarea data-free rows="1" placeholder="Names">${esc((S.team.there || {}).note || '')}</textarea></article>`;
+  $$('.card', box).forEach(card => {
+    const id = card.dataset.q, get = () => (S.team[id] = S.team[id] || {});
+    $$('[data-a]', card).forEach(b => b.addEventListener('click', () => {
+      const a = get(); a.a = a.a === b.dataset.a ? '' : b.dataset.a;
+      $$('[data-a]', card).forEach(x => x.setAttribute('aria-pressed', x.dataset.a === a.a));
+      save(); progress();
+    }));
+    $$('[data-note],[data-free]', card).forEach(t => t.addEventListener('input', e => { get().note = e.target.value; save(); progress(); }));
+  });
+}
+
+function progress() {
+  const vis = NEED.filter(it => showAll || !S.who || it.who.includes(S.who));
+  const n1 = vis.filter(it => (S.need[it.n] || {}).a || (S.need[it.n] || {}).pick).length;
+  const n2 = TEAM.filter(q => (S.team[q.id] || {}).a).length;
+  const tot = vis.length + TEAM.length;
+  $('#progt').textContent = `${n1 + n2} of ${tot} answered`;
+  $('#progi').style.width = Math.round(100 * (n1 + n2) / tot) + '%';
+}
+
+function setWho(w) {
+  S.who = S.who === w ? '' : w; showAll = false; save();
+  $$('.whob').forEach(b => b.setAttribute('aria-pressed', b.dataset.who === S.who));
+  renderNeed(); progress();
+}
+
+const LABEL = { done: 'Done', by: 'Will do by', stuck: 'Stuck, or a question', yes: 'Yes', unsure: 'Not sure', no: 'No' };
+function payload() {
+  const rows = [];
+  NEED.forEach(it => {
+    const a = S.need[it.n];
+    if (!a || !(a.a || a.note || a.pick)) return;
+    rows.push({ section: 'Need', item: `${it.n}. ${it.t}`, answer: [LABEL[a.a] || '', a.pick || ''].filter(Boolean).join(': '), by: a.a === 'by' ? (a.by || '') : '', note: a.note || '' });
+  });
+  TEAM.forEach((q, i) => {
+    const a = S.team[q.id];
+    if (!a || !(a.a || a.note)) return;
+    rows.push({ section: 'Team', item: `${i + 1}. ${q.t}`, answer: LABEL[a.a] || '', by: '', note: a.note || '' });
+  });
+  [['more', 'What else would you want Erica to do?'], ['change', 'What would you change?'], ['there', 'Who went through this?']].forEach(([id, t]) => {
+    const a = S.team[id]; if (a && a.note) rows.push({ section: 'Team', item: t, answer: '', by: '', note: a.note });
+  });
+  return { from: S.who || 'Not given', email: S.email || '', rows, hp: $('#hp').value, page: 'laserhq-answers-v1' };
+}
+
+function asText(p) {
+  return `LaserHQ answers from ${p.from}\n\n` + p.rows.map(r =>
+    `${r.section === 'Need' ? 'NEED' : 'TEAM'} ${r.item}\n   ${r.answer || '(no answer)'}${r.by ? ' (by ' + r.by + ')' : ''}${r.note ? '\n   Note: ' + r.note : ''}`).join('\n\n');
+}
+
+async function send() {
+  const st = $('#status'), go = $('#go');
+  const p = payload();
+  if (!p.rows.length) { st.className = 'status bad'; st.textContent = 'Nothing to send yet. Tap an answer first.'; return; }
+  if (!S.who) { st.className = 'status bad'; st.textContent = 'Tap “I’m Helen” or “I’m Vic” at the top first.'; window.scrollTo({ top: 0, behavior: 'smooth' }); return; }
+  if (!ENDPOINT) {
+    location.href = 'mailto:tom@withtomoni.com?subject=' + encodeURIComponent('LaserHQ answers from ' + p.from) + '&body=' + encodeURIComponent(asText(p));
+    st.className = 'status ok'; st.textContent = 'Your email app should open with your answers. Press send there.';
+    return;
+  }
+  go.disabled = true; go.textContent = 'Sending…'; st.className = 'status'; st.textContent = '';
+  try {
+    const r = await fetch(ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(p) });
+    const j = await r.json();
+    if (!j.ok) throw new Error(j.error || 'not saved');
+    S.sent = new Date().toISOString(); save();
+    st.className = 'status ok'; st.textContent = `Sent to Tom ✓ ${new Date(S.sent).toLocaleString('en-GB', { weekday: 'short', hour: '2-digit', minute: '2-digit' })}. Thank you!`;
+  } catch (e) {
+    st.className = 'status bad'; st.textContent = 'That didn’t send. Check your internet and try again, or message Tom on WhatsApp.';
+  } finally { go.disabled = false; go.textContent = 'Send to Tom'; }
+}
+
+$$('.whob').forEach(b => b.addEventListener('click', () => setWho(b.dataset.who)));
+$$('.whob').forEach(b => b.setAttribute('aria-pressed', b.dataset.who === S.who));
+$('[data-showall]').addEventListener('click', () => { showAll = !showAll; renderNeed(); progress(); });
+$('#email').value = S.email || '';
+$('#email').addEventListener('input', e => { S.email = e.target.value.trim(); save(); });
+$('#go').addEventListener('click', send);
+renderNeed(); renderTeam(); progress();
+if (S.sent) { const st = $('#status'); st.className = 'status ok'; st.textContent = `Last sent to Tom ${new Date(S.sent).toLocaleString('en-GB', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' })}. Change anything and send again.`; }
+</script>
+</body>
+</html>
