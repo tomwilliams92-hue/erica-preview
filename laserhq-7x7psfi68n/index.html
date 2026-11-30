@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>LaserHQ: what Tom needs, and the team's thoughts on Erica</title>
+<title>LaserHQ: what Tom needs to get Erica live</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;700;900&display=swap" rel="stylesheet">
@@ -52,7 +52,7 @@ h2{font-size:34px;font-weight:900;line-height:1.15;margin:52px 0 6px;text-wrap:b
 .tag{font-size:14px;font-weight:900;padding:2px 10px;border-radius:999px;background:var(--accent-soft);color:var(--accent)}
 .tag.v{background:var(--green-soft);color:var(--green)}
 .why{font-size:17px;color:var(--body);margin:0}
-.why i{font-style:normal;font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;font-weight:900;color:var(--accent);margin-right:8px}
+.why i{font-style:normal;font-size:14px;letter-spacing:.12em;text-transform:uppercase;font-weight:900;color:var(--accent);margin-right:8px}
 ol.how{margin:14px 0 0;padding:14px 16px 14px 44px;background:var(--off);border-radius:12px;font-size:18px}
 ol.how li{margin:0 0 6px;padding-left:4px}
 ol.how li:last-child{margin-bottom:0}
@@ -93,7 +93,7 @@ textarea:focus,input:focus{outline:3px solid var(--accent-soft);border-color:var
 .status{font-size:18px;font-weight:700;margin:14px 0 0;min-height:1em}
 .status.ok{color:var(--green)} .status.bad{color:var(--red)}
 .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
-.bar{position:sticky;bottom:0;z-index:5;background:rgba(255,255,255,.97);border-top:1px solid var(--rule)}
+.bar{position:sticky;bottom:0;z-index:5;background:#fff;border-top:2px solid var(--rule);box-shadow:0 -6px 16px rgba(0,0,0,.06)}
 .bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
 .prog{flex:1;min-width:0}
 .prog b{font-size:17px}
@@ -119,6 +119,69 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-off
   .bar a{font-size:16px;padding:10px 14px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* 30.11: prices, health answers, open questions, and the link to Erica's Feedback screen */
+.jump{display:inline-flex;align-items:center;gap:6px;margin:12px 0 0;font-size:17px;font-weight:900;color:var(--accent)}
+.toc{display:flex;flex-direction:column;gap:8px;margin:22px 0 0;padding:0;list-style:none;counter-reset:p}
+.toc a{display:flex;align-items:center;gap:12px;padding:12px 16px;background:var(--paper);border:1px solid var(--rule);border-radius:12px;color:var(--ink);text-decoration:none;font-weight:700;font-size:18px}
+.toc a:before{counter-increment:p;content:counter(p);flex:none;width:30px;height:30px;border-radius:50%;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;font-weight:900;font-size:16px}
+.toc a span{margin-left:auto;flex:none;white-space:nowrap;font-size:15px;font-weight:700;color:var(--body);padding-left:10px}
+.toc a[hidden]{display:none}
+.clash .opts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:14px 0 0}
+.price{font:inherit;min-height:64px;min-width:120px;padding:8px 22px;border-radius:14px;border:2px solid var(--rule);background:var(--paper);color:var(--ink);cursor:pointer;text-align:left}
+.price b{display:block;font-size:26px;font-weight:900;line-height:1.1}
+.price small{display:block;font-size:15px;color:var(--ink);font-weight:500;margin-top:4px;line-height:1.35}
+.price[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:#fff}
+.price[aria-pressed="true"] small{color:#fff}
+.price[aria-pressed="true"] b:before{content:"✓ "}
+.where{margin:12px 0 0;padding:0;list-style:none;font-size:16px;color:var(--body)}
+.where li{margin:0 0 4px}
+.where a{color:var(--accent);font-weight:700;overflow-wrap:anywhere}
+.plist{background:var(--paper);border:1px solid var(--rule);border-radius:16px;margin:0 0 14px;overflow:hidden}
+.plist summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:12px;padding:18px 20px;font-size:21px;font-weight:900}
+.plist summary::-webkit-details-marker{display:none}
+.plist summary:after{content:"Open";margin-left:auto;flex:none;font-size:15px;font-weight:900;color:var(--accent);background:var(--accent-soft);padding:6px 14px;border-radius:999px}
+.plist[open] summary:after{content:"Close"}
+.plist .state{white-space:nowrap;font-size:15px;font-weight:900;padding:3px 10px;border-radius:999px;background:var(--off);color:var(--body);flex:none}
+.plist .state.ok{background:var(--green-soft);color:var(--green)}
+.plist .state.bad{background:var(--red-soft);color:var(--red)}
+.prow{display:grid;grid-template-columns:1fr auto;gap:6px 14px;align-items:center;padding:12px 20px;border-top:1px solid var(--rule)}
+.prow .nm{font-size:18px;font-weight:700;line-height:1.3}
+.prow .pr{font-size:16px;color:var(--body);margin-top:2px}
+.prow .pr b{color:var(--ink);font-size:18px}
+.prow .bt{display:flex;gap:6px}
+.mini{font:inherit;font-size:16px;font-weight:900;min-height:44px;padding:6px 14px;border-radius:999px;border:2px solid var(--rule);background:var(--paper);color:var(--ink);cursor:pointer}
+.mini.ok[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:#fff}
+.mini.no[aria-pressed="true"]{background:var(--red);border-color:var(--red);color:#fff}
+.prow.wrong{background:var(--red-soft)}
+.prow .fix{grid-column:1/-1;display:flex;align-items:center;gap:10px;font-size:17px;font-weight:900;color:var(--red)}
+.prow .fix[hidden]{display:none}
+.prow .fix input{flex:1;min-width:0;font:inherit;font-size:18px;font-weight:400;padding:10px 12px;border:2px solid var(--red);border-radius:10px;background:var(--paper);color:var(--ink)}
+.plist .foot{display:flex;justify-content:flex-end;padding:12px 20px;border-top:1px solid var(--rule);background:var(--off)}
+.go2{font:inherit;font-size:17px;font-weight:900;min-height:48px;padding:8px 18px;border-radius:12px;border:0;background:var(--green);color:#fff;cursor:pointer}
+blockquote{margin:12px 0 0;padding:12px 16px;background:var(--off);border-left:4px solid var(--accent);border-radius:0 12px 12px 0;font-size:18px}
+.src{display:block;margin-top:8px;font-size:15px;color:var(--body)}
+.src a{color:var(--accent);font-weight:700;overflow-wrap:anywhere}
+.chk{margin:10px 0 0;font-size:16px;font-weight:700;color:var(--amber)}
+.qd{font-size:16px;color:var(--body);margin:2px 0 0}
+.fbcard{background:var(--accent);color:#fff;border-radius:18px;padding:26px 22px;margin:0 0 14px}
+.fbcard h3{font-size:26px;font-weight:900;line-height:1.2;margin:0 0 8px}
+.fbcard p{margin:0 0 4px;font-size:18px}
+.fbcard ol{margin:14px 0 18px;padding-left:26px;font-size:18px}
+.fbcard ol li{margin:0 0 6px}
+.fbgo{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:62px;padding:12px 26px;border-radius:14px;background:#fff;color:var(--accent);font-size:21px;font-weight:900;text-decoration:none}
+.fbcard .alt{display:block;margin-top:14px;font-size:16px;color:#fff}
+.notyou{font-size:17px;color:var(--body);margin:0 0 10px}
+textarea::placeholder,input::placeholder{color:#76706A;opacity:1}
+@media (max-width:600px){
+ .prow{padding:12px 14px}
+ .plist summary{padding:16px 14px;font-size:19px;flex-wrap:wrap}
+ .plist summary [data-gs]{order:3;flex-basis:100%}
+ .clash .opts{grid-template-columns:1fr}
+ .toc a{font-size:17px;padding:10px 12px}
+ .toc a span{font-size:14px}
+ .fbgo{width:100%}
+}
 </style>
 </head>
 <body>
@@ -126,8 +189,8 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-off
 
 <main class="wrap">
   <section class="hero">
-    <h1>What I need, and what the team thinks<span class="dot">.</span></h1>
-    <p class="lead">Two parts. Tap your answers, then press <b>Send to Tom</b> at the bottom. Your answers stay here if you come back later.</p>
+    <h1>What I need to get Erica live<span class="dot">.</span></h1>
+    <p class="lead">Tap your answers as you go, then press <b>Send to Tom</b> at the bottom. Your answers stay here if you come back later, so it doesn't need doing in one go.</p>
 
     <div class="who">
       <p>Who's answering?</p>
@@ -137,24 +200,64 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-off
       </div>
     </div>
 
+    <ol class="toc">
+      <li><a href="#p1">Logins and set-up <span data-count="need"></span></a></li>
+      <li><a href="#prices">Prices <span data-count="prices"></span></a></li>
+      <li><a href="#health" data-part="health">Health answers <span data-count="health"></span></a></li>
+      <li><a href="#questions">Questions only you can answer <span data-count="qs"></span></a></li>
+      <li><a href="#feedback">The team's feedback on Erica <span>in Erica</span></a></li>
+    </ol>
+
     <div class="safe">
       <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="#B3261E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
-      <div><b>No passwords or card details on this page.</b>Logins are made for tom@laserhq.co.uk, so nobody has to share theirs.</div>
+      <div><b>No passwords or card details on this page.</b>Logins are made for tom@laserhq.co.uk, and inboxes are connected on a quick call, so nobody has to share theirs.</div>
     </div>
   </section>
 
-  <h2>Part 1: What I need<span class="dot">.</span></h2>
+  <h2 id="p1">1. Logins and set-up<span class="dot">.</span></h2>
   <p class="sub" data-subtitle>Each one says why, and how to do it.</p>
   <div id="need"></div>
   <button type="button" class="showall" data-showall hidden>Show everyone's list</button>
 
-  <h2>Part 2: Erica, with the admin team<span class="dot">.</span></h2>
-  <p class="sub">Go through these together. Tap <b>Yes</b>, <b>Not sure</b> or <b>No</b>. Nothing gets built from this yet. It shows me what to change.</p>
-  <div id="team"></div>
+  <h2 id="prices">2. Prices<span class="dot">.</span></h2>
+  <p class="sub">Erica only quotes a price you've said is right. First the four the website gives two ways, then everything else.</p>
+  <div class="grp">The website gives two prices <small>tap the right one</small></div>
+  <div id="clash"></div>
+  <div id="plistwrap">
+    <div class="grp">Every price Erica uses</div>
+    <p class="notyou">Open each list. Tap <b>Right</b> or <b>Wrong</b> on each price, or press <b>The rest are right</b> at the bottom. If one's wrong, type the right price in the box.</p>
+    <div id="plist"></div>
+  </div>
+
+  <section id="health" data-part="health">
+    <h2>3. Health answers<span class="dot">.</span></h2>
+    <p class="sub">These are in LaserHQ's own words, from your website. Erica won't send any of them until you say yes. Until then, they go to the team.</p>
+    <div id="hlist"></div>
+  </section>
+  <p class="notyou" data-notyou="health" hidden>Part 3 is Helen's: eight health answers to say yes to. <button type="button" class="showall" data-showpart="health">Show it anyway</button></p>
+
+  <h2 id="questions">4. Questions only you can answer<span class="dot">.</span></h2>
+  <p class="sub" data-qsub>Clients ask these, and the website doesn't say. Write the answer the way you'd say it to a client. A few words is fine, and skip any you're not sure of.</p>
+  <div id="qlist"></div>
+
+  <h2 id="feedback">5. The team's feedback on Erica<span class="dot">.</span></h2>
+  <p class="sub">This part happens inside Erica itself, so the team can try it as they answer.</p>
+  <div class="fbcard">
+    <h3>Go through Erica together in your team meeting</h3>
+    <p>It's a demo with made-up clients, so nothing you press goes to a real person.</p>
+    <ol>
+      <li>Open Erica on the big screen with the button below.</li>
+      <li>Tap <b>Sign in with Google</b>. In the demo it signs you straight in.</li>
+      <li>Have a look round. Use <b>Viewing as</b> to see Erica as the front desk or a therapist.</li>
+      <li>Tap <b>Give feedback</b>, answer the nine questions together, and press <b>Send to Tom</b>.</li>
+    </ol>
+    <a class="fbgo" href="https://tomwilliams92-hue.github.io/erica-preview/#feedback" target="_blank" rel="noopener">Open Erica's feedback page →</a>
+    <a class="alt" href="https://tomwilliams92-hue.github.io/erica-preview/" target="_blank" rel="noopener">Or start on the Dashboard: tomwilliams92-hue.github.io/erica-preview</a>
+  </div>
 
   <section class="send" id="send">
     <h2>Send to Tom<span class="dot">.</span></h2>
-    <p class="sub" style="margin:0">You can change answers and send again at any time.</p>
+    <p class="sub" style="margin:0">Parts 1 to 4. You can change answers and send again at any time.</p>
     <label>Your email, so I can reply (optional)
       <input class="txt" type="email" id="email" autocomplete="email" placeholder="name@laserhq.co.uk">
     </label>
@@ -174,6 +277,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-off
 // Answers are saved to Tom's Google Sheet through this web address. Until it is set, Send opens an email instead.
 const ENDPOINT = '';
 const KEY = 'lhq-answers-v1';
+const DATA = {"lhr_std":[{"k":"price-laser-hair-removal-full-body-package","name":"Full body package","one":"£300","up":"£1,500","six":true},{"k":"price-laser-hair-removal-men-s-full-back-and-full-torso","name":"Men’s full back and full torso","one":"£190","up":"","six":false},{"k":"price-laser-hair-removal-full-face","name":"Full face","one":"£65","up":"£325","six":true},{"k":"price-laser-hair-removal-full-face-and-neck","name":"Full face and neck","one":"£70","up":"£350","six":true},{"k":"price-laser-hair-removal-half-face","name":"Half face","one":"£55","up":"£275","six":true},{"k":"price-laser-hair-removal-half-face-and-neck","name":"Half face and neck","one":"£60","up":"£300","six":true},{"k":"price-laser-hair-removal-sideburns","name":"Sideburns","one":"£40","up":"£200","six":true},{"k":"price-laser-hair-removal-top-lip-and-chin","name":"Top lip and chin","one":"£35","up":"£175","six":true},{"k":"price-laser-hair-removal-hairline","name":"Hairline","one":"£40","up":"£200","six":true},{"k":"price-laser-hair-removal-full-scalp","name":"Full scalp","one":"£100","up":"£500","six":true},{"k":"price-laser-hair-removal-half-scalp","name":"Half scalp","one":"£50","up":"£250","six":true},{"k":"price-laser-hair-removal-front-of-neck","name":"Front of neck","one":"£55","up":"£275","six":true},{"k":"price-laser-hair-removal-nape-of-neck","name":"Nape of neck","one":"£55","up":"£275","six":true},{"k":"price-laser-hair-removal-hands-and-fingers","name":"Hands and fingers","one":"£28","up":"£140","six":true},{"k":"price-laser-hair-removal-underarms","name":"Underarms","one":"£55","up":"£275","six":true},{"k":"price-laser-hair-removal-chest","name":"Chest","one":"£40","up":"£200","six":true},{"k":"price-laser-hair-removal-nipples","name":"Nipples","one":"£20","up":"£100","six":true},{"k":"price-laser-hair-removal-stomach","name":"Stomach","one":"£55","up":"£275","six":true},{"k":"price-laser-hair-removal-navel-line","name":"Navel line","one":"£35","up":"£175","six":true},{"k":"price-laser-hair-removal-shoulders","name":"Shoulders","one":"£55","up":"£275","six":true},{"k":"price-laser-hair-removal-full-back","name":"Full back","one":"£110","up":"£550","six":true},{"k":"price-laser-hair-removal-full-torso","name":"Full torso","one":"£110","up":"£550","six":true},{"k":"price-laser-hair-removal-lower-back","name":"Lower back","one":"£55","up":"£275","six":true},{"k":"price-laser-hair-removal-full-arms","name":"Full arms","one":"£100","up":"£500","six":true},{"k":"price-laser-hair-removal-half-arms","name":"Half arms","one":"£55","up":"£275","six":true},{"k":"price-laser-hair-removal-feet-and-toes","name":"Feet and toes","one":"£28","up":"£140","six":true},{"k":"price-laser-hair-removal-bikini","name":"Bikini","one":"£55","up":"£275","six":true},{"k":"price-laser-hair-removal-brazilian","name":"Brazilian","one":"£75","up":"£375","six":true},{"k":"price-laser-hair-removal-hollywood","name":"Hollywood","one":"£95","up":"£475","six":true},{"k":"price-laser-hair-removal-hollywood-front-and-back","name":"Hollywood front and back","one":"£105","up":"£525","six":true},{"k":"price-laser-hair-removal-buttocks","name":"Buttocks","one":"£50","up":"£250","six":true},{"k":"price-laser-hair-removal-half-legs","name":"Half legs","one":"£60","up":"£300","six":true},{"k":"price-laser-hair-removal-full-legs","name":"Full legs","one":"£110","up":"£550","six":true},{"k":"price-laser-hair-removal-intimate-back-peri-anal","name":"Intimate back (peri anal)","one":"£20","up":"£100","six":true},{"k":"price-laser-hair-removal-hollywood-bikini-prep-package","name":"Hollywood bikini prep package (Hollywood, underarms and half legs)","one":"£165","up":"£825","six":true},{"k":"price-laser-hair-removal-brazilian-bikini-prep-package","name":"Brazilian bikini prep package (Brazilian, underarms and half legs)","one":"£145","up":"£725","six":true},{"k":"price-laser-hair-removal-bikini-prep-package","name":"Bikini prep package (Bikini, underarms and half legs)","one":"£130","up":"£650","six":true},{"k":"price-laser-hair-removal-clients-favourite-package","name":"Clients favourite package (full legs, underarms and Hollywood)","one":"£190","up":"£950","six":true},{"k":"price-laser-hair-removal-pick-and-mix-package","name":"Pick and mix package","one":"£220","up":"£1,100","six":true},{"k":"price-laser-hair-removal-men-s-chest-and-shoulders","name":"Men’s chest and shoulders","one":"£70","up":"£350","six":false},{"k":"price-laser-hair-removal-beard-shaping","name":"Beard shaping","one":"£45","up":"£225","six":false}],"lhr_ldn":[{"k":"price-laser-hair-removal-full-face-london","name":"Full face","one":"£95","up":"£475","six":true},{"k":"price-laser-hair-removal-full-face-and-neck-london","name":"Full face and neck","one":"£100","up":"£500","six":true},{"k":"price-laser-hair-removal-half-face-london","name":"Half face","one":"£85","up":"£425","six":true},{"k":"price-laser-hair-removal-half-face-and-neck-london","name":"Half face and neck","one":"£90","up":"£450","six":true},{"k":"price-laser-hair-removal-sideburns-london","name":"Sideburns","one":"£70","up":"£350","six":true},{"k":"price-laser-hair-removal-top-lip-and-chin-london","name":"Top lip and chin","one":"£65","up":"£325","six":true},{"k":"price-laser-hair-removal-hairline-london","name":"Hairline","one":"£70","up":"£350","six":true},{"k":"price-laser-hair-removal-full-scalp-london","name":"Full scalp","one":"£130","up":"£650","six":true},{"k":"price-laser-hair-removal-half-scalp-london","name":"Half scalp","one":"£80","up":"£400","six":true},{"k":"price-laser-hair-removal-front-of-neck-london","name":"Front of neck","one":"£65","up":"£325","six":true},{"k":"price-laser-hair-removal-nape-of-neck-london","name":"Nape of neck","one":"£70","up":"£350","six":true},{"k":"price-laser-hair-removal-hands-and-fingers-london","name":"Hands and fingers","one":"£50","up":"£250","six":true},{"k":"price-laser-hair-removal-underarms-london","name":"Underarms","one":"£80","up":"£400","six":true},{"k":"price-laser-hair-removal-chest-london","name":"Chest","one":"£80","up":"£400","six":true},{"k":"price-laser-hair-removal-nipples-london","name":"Nipples","one":"£50","up":"£250","six":true},{"k":"price-laser-hair-removal-stomach-london","name":"Stomach","one":"£85","up":"£425","six":true},{"k":"price-laser-hair-removal-navel-line-london","name":"Navel line","one":"£65","up":"£325","six":true},{"k":"price-laser-hair-removal-shoulders-london","name":"Shoulders","one":"£85","up":"£425","six":true},{"k":"price-laser-hair-removal-full-back-london","name":"Full back","one":"£140","up":"£700","six":true},{"k":"price-laser-hair-removal-full-torso-london","name":"Full torso","one":"£140","up":"£700","six":true},{"k":"price-laser-hair-removal-lower-back-london","name":"Lower back","one":"£85","up":"£425","six":true},{"k":"price-laser-hair-removal-full-arms-london","name":"Full arms","one":"£130","up":"£650","six":true},{"k":"price-laser-hair-removal-half-arms-london","name":"Half arms","one":"£85","up":"£425","six":true},{"k":"price-laser-hair-removal-feet-and-toes-london","name":"Feet and toes","one":"£50","up":"£250","six":true},{"k":"price-laser-hair-removal-bikini-london","name":"Bikini","one":"£85","up":"£425","six":true},{"k":"price-laser-hair-removal-brazilian-london","name":"Brazilian","one":"£105","up":"£525","six":true},{"k":"price-laser-hair-removal-hollywood-london","name":"Hollywood","one":"£125","up":"£625","six":true},{"k":"price-laser-hair-removal-hollywood-front-and-back-london","name":"Hollywood front and back","one":"£135","up":"£675","six":true},{"k":"price-laser-hair-removal-buttocks-london","name":"Buttocks","one":"£80","up":"£400","six":true},{"k":"price-laser-hair-removal-half-legs-london","name":"Half legs","one":"£90","up":"£450","six":true},{"k":"price-laser-hair-removal-full-legs-london","name":"Full legs","one":"£140","up":"£700","six":true},{"k":"price-laser-hair-removal-intimate-back-peri-anal-london","name":"Intimate back (peri anal)","one":"£50","up":"£250","six":true},{"k":"price-laser-hair-removal-hollywood-bikini-prep-package-london","name":"Hollywood bikini prep package (Hollywood, underarms and half legs)","one":"£210","up":"£1,050","six":true},{"k":"price-laser-hair-removal-brazilian-bikini-prep-package-london","name":"Brazilian bikini prep package (Brazilian, underarms and half legs)","one":"£195","up":"£975","six":true},{"k":"price-laser-hair-removal-bikini-prep-package-london","name":"Bikini prep package (Hollywood, underarms and half legs)","one":"£180","up":"£900","six":true},{"k":"price-laser-hair-removal-clients-favourite-package-london","name":"Clients favourite package (full legs, underarms and Hollywood)","one":"£290","up":"£1,450","six":true},{"k":"price-laser-hair-removal-pick-and-mix-package-london","name":"Pick and mix package","one":"£340","up":"£1,700","six":true},{"k":"price-laser-hair-removal-full-body-package-london","name":"Full body package","one":"£450","up":"£2,250","six":true},{"k":"price-laser-hair-removal-men-s-full-back-and-full-torso-london","name":"Men’s full back and full torso","one":"£240","up":"£1,200","six":false},{"k":"price-laser-hair-removal-men-s-chest-and-shoulders-london","name":"Men’s chest and shoulders","one":"£120","up":"£600","six":false},{"k":"price-laser-hair-removal-beard-shaping-london","name":"Beard shaping","one":"£95","up":"£475","six":false}],"other":[{"k":"price-co2-fractional-laser-prices-manchester","name":"CO2 fractional laser prices · Manchester","text":"CO2 fractional laser, per session: upper eyelids (blephs) £250; lower eyelids (blephs) £250; full eyes £300; full face excluding eyes £450; full face including eyes £550; full face and neck £600; full face, eyes and neck £700; neck £120; decolletage £250. Scars and stretch marks are priced at your consultation."},{"k":"price-eyebrow-spmu-removal-prices-leeds","name":"Eyebrow SPMU removal prices · Leeds","text":"Eyebrow tattoo (SPMU) removal: partial brow £42.50 a session or £212.50 paid upfront; full brow £85 a session or £425 paid upfront."},{"k":"price-eyebrow-spmu-removal-prices-liverpool","name":"Eyebrow SPMU removal prices · Liverpool","text":"Eyebrow tattoo (SPMU) removal: partial brow £42.50 a session or £212.50 paid upfront; full brow £85 a session or £425 paid upfront."},{"k":"price-eyebrow-spmu-removal-prices-manchester","name":"Eyebrow SPMU removal prices · Manchester","text":"Eyebrow tattoo (SPMU) removal: partial brow £42.50 a session or £212.50 paid upfront; full brow £85 a session or £425 paid upfront."},{"k":"price-eyebrow-spmu-removal-prices-newcastle","name":"Eyebrow SPMU removal prices · Newcastle","text":"Eyebrow tattoo (SPMU) removal: partial brow £52.50 a session or £262.50 paid upfront; full brow £105 a session or £525 paid upfront."},{"k":"price-eyeliner-spmu-removal-prices-london","name":"Eyeliner SPMU removal prices · London","text":"Eyeliner tattoo (SPMU) removal: upper lid removal £450; lower lid removal £450; full eye removal £500. In London this is only available on set clinic dates with our CEO, Helen."},{"k":"price-eyeliner-spmu-removal-prices-manchester","name":"Eyeliner SPMU removal prices · Manchester","text":"Eyeliner tattoo (SPMU) removal: upper lid removal £250; lower lid removal £250; full eye removal £300."},{"k":"price-fungal-nail-laser-treatment-prices-london","name":"Fungal nail laser treatment prices · London","text":"Fungal nail laser treatment is priced per hand or foot: £85 a session, or £225 for a course of 3."},{"k":"price-fungal-nail-laser-treatment-prices","name":"Fungal nail laser treatment prices · all clinics","text":"Fungal nail laser treatment is priced per hand or foot: £75 a session, or £200 for a course of 3."},{"k":"price-pigmentation-removal-prices-london","name":"Pigmentation removal prices · London","text":"Pigmentation removal starts from £95 a session. We confirm your price at your consultation, once we have seen the full area."},{"k":"price-pigmentation-removal-prices","name":"Pigmentation removal prices · all clinics","text":"Pigmentation removal starts from £60 a session. We confirm your price at your consultation, once we have seen the full area."},{"k":"price-sun-erase-laser-treatment-prices-leeds","name":"Sun-Erase laser treatment prices · Leeds","text":"Our Sun-Erase laser treatment for the full face is £150 a session, or £400 for a course of 3. Other areas, such as the chest, can be added for an extra fee."},{"k":"price-sun-erase-laser-treatment-prices-liverpool","name":"Sun-Erase laser treatment prices · Liverpool","text":"Our Sun-Erase laser treatment for the full face is £150 a session, or £400 for a course of 3. Other areas, such as the chest, can be added for an extra fee."},{"k":"price-sun-erase-laser-treatment-prices-manchester","name":"Sun-Erase laser treatment prices · Manchester","text":"Our Sun-Erase laser treatment for the full face is £150 a session, or £400 for a course of 3. Other areas, such as the chest, can be added for an extra fee."},{"k":"price-tattoo-removal-prices-leeds","name":"Tattoo removal prices · Leeds","text":"Tattoo removal is priced by the size of the tattoo: extra small (up to 3cm x 3cm) £40 a session; small (up to 5cm x 5cm) £60 a session or £300 paid upfront; medium (up to 10cm x 10cm) £95 a session or £475 paid upfront; large (up to 15cm x 15cm) £150 a session or £750 paid upfront. For anything bigger we confirm the price at your consultation, where we can also group several tattoos together."},{"k":"price-tattoo-removal-prices-liverpool","name":"Tattoo removal prices · Liverpool","text":"Tattoo removal is priced by the size of the tattoo: extra small (up to 3cm x 3cm) £40 a session; small (up to 5cm x 5cm) £60 a session or £300 paid upfront; medium (up to 10cm x 10cm) £95 a session or £475 paid upfront; large (up to 15cm x 15cm) £150 a session or £750 paid upfront. For anything bigger we confirm the price at your consultation, where we can also group several tattoos together."},{"k":"price-tattoo-removal-prices-london","name":"Tattoo removal prices · London","text":"Tattoo removal is priced by the size of the tattoo: extra small (up to 3cm x 3cm) £95 a session or £475 paid upfront; small (up to 5cm x 5cm) £115 a session or £575 paid upfront; medium (up to 10cm x 10cm) £160 a session or £800 paid upfront; large (up to 15cm x 15cm) £205 a session or £1,025 paid upfront. For anything bigger we confirm the price at your consultation, where we can also group several tattoos together."},{"k":"price-tattoo-removal-prices-manchester","name":"Tattoo removal prices · Manchester","text":"Tattoo removal is priced by the size of the tattoo: extra small (up to 3cm x 3cm) £40 a session or £200 paid upfront; small (up to 5cm x 5cm) £60 a session or £300 paid upfront; medium (up to 10cm x 10cm) £95 a session or £475 paid upfront; large (up to 15cm x 15cm) £150 a session or £750 paid upfront. For anything bigger we confirm the price at your consultation, where we can also group several tattoos together."},{"k":"price-tattoo-removal-prices-newcastle","name":"Tattoo removal prices · Newcastle","text":"Tattoo removal is priced by the size of the tattoo: extra small (up to 3cm x 3cm) £60 a session or £300 paid upfront; small (up to 5cm x 5cm) £80 a session or £400 paid upfront; medium (up to 10cm x 10cm) £115 a session or £575 paid upfront; large (up to 15cm x 15cm) £170 a session or £850 paid upfront. For anything bigger we confirm the price at your consultation, where we can also group several tattoos together."},{"k":"price-thread-vein-and-cherry-angioma-removal-prices-london","name":"Thread vein and cherry angioma removal prices · London","text":"Thread vein and cherry angioma removal is priced per session by the time it takes: 15 minutes £80; 25 minutes £140; 40 minutes £200."},{"k":"price-thread-vein-and-cherry-angioma-removal-prices","name":"Thread vein and cherry angioma removal prices · all clinics","text":"Thread vein and cherry angioma removal is priced per session by the time it takes: 15 minutes £60; 25 minutes £120; 40 minutes £180."}],"health":[{"id":"h1","q":"Will laser hair removal help my acne?","w":"Laser hair removal can play a part in reducing some of the causes and exacerbating factors of acne, but it’s a complex condition that needs specialist dermatological help.","src":"laserhq.co.uk/blogs/news/can-laser-hair-removal-help-to-get-rid-of-acne","check":""},{"id":"h2","q":"I've got sensitive skin, can I still have laser hair removal?","w":"Yes, lasers can be used for hair removal on sensitive skin. The therapist will need to make some adjustments, and there are times when laser treatment isn’t recommended, but in general it is fine.","src":"laserhq.co.uk/blogs/news/can-laser-hair-removal-help-to-get-rid-of-acne","check":""},{"id":"h3","q":"Is laser hair removal safe? What are the side effects?","w":"When it’s done properly, with well-trained experts and professional equipment, the side effects are either mild or non-existent for most people.","src":"laserhq.co.uk/blogs/news/are-there-side-effects-to-laser-hair-removal","check":""},{"id":"h4","q":"Could laser make patches of my skin lighter or darker?","w":"There are cases where temporary pigmentation changes occur, which could mean lightening or darkening. This will usually return to normal after a few days or possibly weeks.","src":"laserhq.co.uk/blogs/news/are-there-side-effects-to-laser-hair-removal","check":""},{"id":"h5","q":"When should I have my last session before a holiday?","w":"The best time to have your laser session is approximately 3 weeks before your holiday. After a session it takes between 1-2 weeks until the hair begins to shed.","src":"laserhq.co.uk/blogs/news/laser-hair-removal-and-holidays","check":"A LaserHQ blog (March 2025) says about 3 weeks before a holiday; the treatment page says no sun for 2 weeks either side. OK to send this as written?"},{"id":"h6","q":"What moisturiser can I use afterwards, and do you sell aloe vera?","w":"Use a gentle, fragrance-free moisturiser to soothe the treated area. We use our very own aloe vera, which you can buy in clinic or online.","src":"laserhq.co.uk/blogs/news/consistent-laser-hair-removal-appointments-why-it-s-important","check":""},{"id":"h7","q":"My hair is growing back after my first session, has it not worked?","w":"That’s normal. A week or two after your first session you will start seeing hair growing back naturally. It will be less than normal, and it can look patchy, with some areas completely smooth and others relatively dense. It will be addressed in your next sessions.","src":"laserhq.co.uk/blogs/news/what-to-expect-after-your-first-laser-hair-removal-session","check":""},{"id":"h8","q":"Do you do laser hair removal for hidradenitis suppurativa (HS)?","w":"Laser hair removal for hidradenitis suppurativa is a clinically recognised treatment option. It won't cure HS, but for many people it makes a significant and lasting difference to their symptoms and quality of life.","src":"laserhq.co.uk/pages/hidradenitis-suppurativa","check":""}],"qs":[{"id":"q1","cat":"Booking","q":"Can my partner or a friend wait in reception while I have my treatment?","helen":false,"d":"The terms say guests shouldn't attend unless agreed in advance. Can a partner or friend wait in reception while a client is treated?"},{"id":"q2","cat":"Booking","q":"What time should I get there, do I need to come early?","helen":false,"d":"Should clients arrive early for an appointment, and by how long?"},{"id":"q3","cat":"Booking","q":"Will I have to take my clothes off? Can I keep my underwear on for a bikini or Brazilian?","helen":false,"d":"What do clients undress for (bikini, Brazilian, legs, back), what can they keep on, and are they given anything to cover up?"},{"id":"q4","cat":"Booking","q":"Can I have someone in the treatment room with me?","helen":false,"d":"The terms say guests by prior agreement only. Can a client have a chaperone or companion in the treatment room, and how do they arrange it?"},{"id":"q5","cat":"Booking","q":"Can I have more than one area done in the same appointment?","helen":false,"d":"Can a client have several areas treated in one appointment, and is there a limit on how many or how long?"},{"id":"q6","cat":"Booking","q":"How many sessions have I got left on my course?","helen":false,"d":"Erica can't see a client's course balance. When someone asks how many sessions they have left, what should she say (pass to the desk, or point them to the app)?"},{"id":"q7","cat":"Booking","q":"I can't log in to the app, what do I do?","helen":false,"d":"What should Erica tell a client who can't log in to the app or has forgotten their password?"},{"id":"q8","cat":"Booking","q":"How do I change my phone number or email on my account?","helen":false,"d":"How does a client change the phone number or email we hold for them?"},{"id":"q9","cat":"Consultation and patch test","q":"Can I do my consultation over the phone or on a video call?","helen":false,"d":"Can a consultation be done by phone or video call, or does it have to be in clinic (the patch test needs a visit)?"},{"id":"q10","cat":"Consultation and patch test","q":"Do I have to fill in the medical form again before every session?","helen":true,"d":"How often do clients fill in the medical questionnaire or consent form: once, every session, or when something changes?"},{"id":"q11","cat":"Policies","q":"What happens if you cancel or move my appointment?","helen":false,"d":"The terms say LaserHQ may cancel or reschedule where necessary. What happens to the client's deposit, and what should Erica say, when we cancel or move an appointment?"},{"id":"q12","cat":"Policies","q":"Will I be charged if I'm ill or something comes up on the day?","helen":false,"d":"The terms say under 48 hours' notice may mean losing the deposit, a session or a fee. Is there any exception for illness or an emergency, and what should Erica say?"},{"id":"q13","cat":"Policies","q":"Can I get a copy of my records, consent form or photos?","helen":false,"d":"The terms say records and clinical photographs are kept and point to the privacy policy. How does a client ask for a copy of their records, consent form or photos?"},{"id":"q14","cat":"Clinics","q":"Are you open on bank holidays and over Christmas?","helen":false,"d":"Are the clinics open on bank holidays and between Christmas and New Year? If it differs by clinic, which are open when?"},{"id":"q15","cat":"Clinics","q":"Do you do hormone blood tests?","helen":true,"d":"A March 2025 blog says a free 30-minute hormone consultation with Ella Gorton runs monthly at the Manchester clinic, by phone, Zoom or face to face. Is that still running, and what should Erica say?"},{"id":"q16","cat":"Clinics","q":"Are you insured? Are your therapists and lasers regulated?","helen":false,"d":"What should Erica say when asked whether the clinics are insured, licensed or regulated (and by whom)?"},{"id":"q17","cat":"Laser hair removal","q":"What's the difference between a bikini, Brazilian and Hollywood?","helen":false,"d":"The price list names bikini, Brazilian and Hollywood but doesn't describe them. What does each one cover?"},{"id":"q18","cat":"Laser hair removal","q":"Will my hair grow back thicker or darker after laser?","helen":true,"d":"What should Erica say to a client who asks whether laser can make hair grow back thicker, darker or in greater amounts?"},{"id":"q19","cat":"Laser hair removal","q":"Do I get eye protection during treatment?","helen":true,"d":"The terms mention eye shields for eyeliner removal only. What eye protection do clients wear for laser hair removal and other treatments?"},{"id":"q20","cat":"Laser hair removal","q":"What if I miss a session or leave a long gap, do I have to start again?","helen":true,"d":"The blog says skipping sessions makes treatment less effective. If a client has missed sessions or left a long gap, do they start again, need a new patch test, or carry on?"},{"id":"q21","cat":"Laser hair removal","q":"What's in the Full Body, Pick n Mix and Client's Favourite packages?","helen":false,"d":"The price page gives the package prices but not what's in them. Which areas are in Full Body, Pick n Mix and Client's Favourite?"},{"id":"q22","cat":"Laser hair removal","q":"What are the men's grooming packages and what do they cost?","helen":false,"d":"The men's blog mentions Men's Grooming Packages at a reduced rate but gives no contents or prices. What are they, and what do they cost at each clinic?"},{"id":"q23","cat":"Suitability","q":"Can I have laser hair removal if I'm on the pill, on HRT or going through the menopause?","helen":true,"d":"What should Erica say to a client on the pill, on HRT or going through the menopause who asks if they can have laser hair removal?"},{"id":"q24","cat":"Suitability","q":"Can I have treatment if I've had cancer or I'm having chemotherapy?","helen":true,"d":"What should Erica say to a client who has had cancer, or is having chemotherapy or radiotherapy?"},{"id":"q25","cat":"Suitability","q":"Can I have laser if I have a pacemaker or a metal implant?","helen":true,"d":"What should Erica say to a client with a pacemaker, or with metal plates, pins or implants near the area?"},{"id":"q26","cat":"Suitability","q":"Can I have laser on skin with spots or active acne?","helen":true,"d":"Can a client be treated over spots or active acne, and what should Erica say?"},{"id":"q27","cat":"Suitability","q":"I've started new medication or found out I'm pregnant since my last session, what do I do?","helen":true,"d":"The terms ask clients to keep their medical information up to date. What should Erica say when a client tells us mid-course about new medication, a new condition or a pregnancy (this goes to a therapist today)?"},{"id":"q28","cat":"Before treatment","q":"Do I need to take my piercings or jewellery off?","helen":true,"d":"Do clients need to take out piercings or take off jewellery in or near the area being treated?"},{"id":"q29","cat":"Before treatment","q":"Do I need to stop my prescription creams before treatment?","helen":true,"d":"The blog says to tell us about prescription medication at the consultation. Do clients need to stop prescription creams (steroid cream, hydroquinone, antibiotic gel) before treatment, and for how long?"},{"id":"q30","cat":"Aftercare","q":"Can I go straight back to work afterwards, is there any downtime?","helen":true,"d":"The men's blog says there's no downtime and most clients are back at their desk or the gym the same day, but our aftercare answer says no gym for 24 to 48 hours. Which is right, and can clients go straight back to work?"},{"id":"q31","cat":"Aftercare","q":"I've got itchy little bumps after my session, is that normal?","helen":true,"d":"The side-effects blog mentions tingling, slight discomfort and redness that passes in an hour or two. What should Erica say about itching or small bumps after a session (this goes to a therapist today)?"},{"id":"q32","cat":"Aftercare","q":"Can I have a massage or a facial after laser?","helen":true,"d":"How long after laser hair removal should a client wait before a massage, facial or other spa treatment on the area?"},{"id":"q33","cat":"Aftercare","q":"Can I wear tight leggings or gym kit after treatment?","helen":true,"d":"Should clients avoid tight clothing after treatment, and for how long?"},{"id":"q34","cat":"Prices and paying","q":"Can I get a receipt or invoice for my course?","helen":false,"d":"How does a client get a receipt or invoice for what they've paid?"},{"id":"q35","cat":"Prices and paying","q":"Do you price match if another clinic is cheaper?","helen":false,"d":"Do we price match another clinic's price? If not, what should Erica say?"},{"id":"q36","cat":"Prices and paying","q":"Do your prices include VAT?","helen":false,"d":"Do the listed prices include VAT?"},{"id":"q37","cat":"Prices and paying","q":"Can I pay in instalments with you directly rather than take out finance?","helen":false,"d":"Besides 0% finance, can a client pay the clinic in instalments directly? If so, how?"},{"id":"q38","cat":"Prices and paying","q":"Can I pause my course while I'm pregnant, abroad or unwell?","helen":false,"d":"The terms say packages must be used within their validity period. Can a course be paused or extended for pregnancy, illness or time abroad, and how does the client ask?"},{"id":"q39","cat":"Prices and paying","q":"Can I add another area to my course or upgrade to a bigger package?","helen":false,"d":"Can a client add an area to a course or upgrade a package part-way through, and how is the price worked out?"},{"id":"q40","cat":"Prices and paying","q":"How much is a top-up session after I've finished my course?","helen":false,"d":"The site says occasional top-up sessions may be needed. What does a top-up session cost once a course is finished?"},{"id":"q41","cat":"Offers","q":"Do my loyalty points or referral credit run out?","helen":false,"d":"The terms say the loyalty programme can be changed or withdrawn. Do loyalty points or referral credit expire, and after how long?"}]};
 
 const NEED = [
   { n: 1, urg: 1, who: ['Vic'], t: 'A LaserHQ Google login for Tom', why: 'Erica’s accounts are then LaserHQ’s, not mine.',
@@ -188,22 +292,23 @@ const NEED = [
     how: ['Open <b>business.facebook.com</b>, then <b>Settings</b>, then <b>People</b>, then <b>Add</b>.',
           'Add <b>tom@laserhq.co.uk</b> with <b>full control</b>.',
           'Have ready: the company number, the registered address, and a recent utility bill or bank statement in LaserHQ’s name. Meta’s check takes a few weeks, so the sooner the better.'] },
-  { n: 4, urg: 1, who: ['Vic'], t: 'The five clinic email addresses', why: 'Each clinic’s enquiries then land in Erica.',
-    how: ['Type the five addresses in the box below.',
-          'Say if each one is its own inbox that someone signs in to, or if they all go to one place.'] },
+  { n: 4, urg: 1, who: ['Vic'], t: 'The clinic email inboxes', why: 'Each clinic’s enquiries land in Erica, and replies go from the same address.',
+    how: ['Type the five clinic email addresses in the box below, and who signs in to each one.',
+          'Say if each one is its own inbox, or if they all go to one place.',
+          'Then a 5-minute call with me. Whoever signs in to each inbox opens a link, signs in as normal and taps <b>Allow</b>. Nobody tells me a password.'] },
   { n: 5, urg: 1, who: ['Vic'], t: 'One real email from the contact form', why: 'To test the website form exactly as it arrives.',
     how: ['Find a recent email that came from the website contact form.',
           'Forward it, as it is, to <b>tom@withtomoni.com</b>.'] },
-  { n: 6, who: ['Vic'], t: 'A yes on the prices and aftercare', why: 'Only your approved answers get “Ready to send”.',
-    how: ['I send you the list of prices and answers Erica uses.',
-          'Mark anything that’s wrong or out of date.',
-          'Tap <b>Done</b> when it’s right.'] },
+  { n: 6, who: ['Vic'], t: 'Check the prices Erica uses', why: 'Erica only quotes prices you’ve said are right.',
+    how: ['Go to <b>Part 2</b> on this page.',
+          'Tap the right price where the website gives two.',
+          'Then go through Erica’s price lists and mark anything that’s wrong.'], jump: '#prices' },
   { n: 7, who: ['Vic'], t: 'The saved reply templates', why: 'Erica then writes the way your team already does.',
     how: ['Copy the saved replies the team use now.',
           'Email them to <b>tom@withtomoni.com</b>. Screenshots are fine.'] },
   { n: 8, who: ['Helen'], t: 'How long to keep client photos', why: 'Photos can be health data. We suggest 90 days.',
     how: ['Pick one below. After that time, photos clients send are deleted from Erica.'],
-    picks: ['30 days', '90 days (suggested)', '6 months'] },
+    pickLabel: 'Keep photos for:', picks: ['30 days', '90 days (suggested)', '6 months'] },
   { n: 9, who: ['Vic'], t: 'Which WhatsApp numbers clients use', why: 'Messages then reach the right clinic.',
     how: ['Type each number and its clinic in the box below.',
           'Or say if it’s one number for everything.'] },
@@ -217,40 +322,53 @@ const NEED = [
   { n: 12, who: ['Vic'], t: 'Who checks Erica, and when', why: 'No draft sits waiting, evenings and weekends too.',
     how: ['Say who checks Erica each day at each clinic.',
           'Say who covers evenings and weekends.'] },
+  { n: 13, who: ['Helen'], t: 'Which Liverpool clinic is live in Phorest', why: 'Phorest shows two Liverpool clinics, so Erica needs to read the right one.',
+    how: ['Phorest lists both <b>Liverpool</b> and <b>(OH Darlin) Liverpool</b>. Tap the one the team books into now.'],
+    pickLabel: 'The live one:', picks: ['Liverpool', '(OH Darlin) Liverpool', 'Both', 'Not sure'] },
 ];
 
-const TEAM = [
-  { id: 'q1', t: 'Every enquiry from all five clinics in one list. Would that help?' },
-  { id: 'q2', t: 'A colour on every enquiry. Is it clear?', rag: 1 },
-  { id: 'q3', t: 'Erica writes a draft, and one of you checks it before it sends. Happy with that?' },
-  { id: 'q9', t: 'For a medical question, photo or possible reaction, the desk sends a quick “a therapist will be in touch today” reply straight away (no advice), and a therapist follows up with the advice. Happy with that?' },
-  { id: 'q4', t: 'Not booked after 48 hours? Erica gets a “still interested?” message ready for you. Yes?' },
-  { id: 'q5', t: 'Erica starts from your own saved replies, so it sounds like you. Yes?' },
-  { id: 'q6', t: 'Everyone has their own login and signs their own messages. Yes?' },
-  { id: 'q7', t: 'Out of hours, clients get an instant “thanks, we’ll reply in the morning”. Yes?' },
-  { id: 'q8', t: 'A short Monday email to management: enquiries, bookings, anything missed. Useful?' },
+/* The website gives these two ways (checked live 27 and 29 November). Never a question of whether a claim is true: just which figure is right. */
+const CLASH = [
+  { id: 'c1', t: 'Full Body package, one session', opts: [['£300', 'Manchester, Liverpool and Leeds price lists, and the Laser Hair Removal page'], ['£360', 'the Pricing page']],
+    links: ['https://laserhq.co.uk/pages/manchester-clinic-price-list', 'https://laserhq.co.uk/pages/pricing'] },
+  { id: 'c2', t: 'Men’s Full Back and Full Torso, course paid upfront', opts: [['£825', 'Manchester, Liverpool, Leeds and Newcastle price lists'], ['£950', 'the Pricing page and the Laser Hair Removal page']],
+    links: ['https://laserhq.co.uk/pages/newcastle-price-list', 'https://laserhq.co.uk/pages/pricing'] },
+  { id: 'c3', t: 'Extra-small tattoo removal, paid upfront', opts: [['£240', 'Liverpool and Leeds price lists'], ['£200', 'Manchester price list (5 sessions × £40)']],
+    links: ['https://laserhq.co.uk/pages/liverpool-clinic-price-list', 'https://laserhq.co.uk/pages/manchester-clinic-price-list'] },
+  { id: 'c4', t: 'CO2 consultation (£50): how much comes back?', opts: [['£30', 'the CO2 Fractional Laser page: £30 back at the end of the course'], ['All £50', 'the CO2 Scar and Stretch Mark page: “a £50 refundable deposit”']],
+    links: ['https://laserhq.co.uk/pages/co2-fractional-laser-treatment', 'https://laserhq.co.uk/pages/c02-fractional-scar-and-stretchmark-removal-treatment'] },
+];
+const CLASH_WHO = ['Helen', 'Vic'];
+const PGROUPS = [
+  { id: 'std', t: 'Laser hair removal: Manchester, Liverpool, Leeds and Newcastle', rows: DATA.lhr_std },
+  { id: 'ldn', t: 'Laser hair removal: London (Harvey Nichols)', rows: DATA.lhr_ldn },
+  { id: 'oth', t: 'Other treatments', rows: DATA.other },
 ];
 
-let S = { who: '', need: {}, team: {}, email: '', sent: '' };
+let S = { who: '', need: {}, clash: {}, price: {}, health: {}, qs: {}, email: '', sent: '' };
 try { S = Object.assign(S, JSON.parse(localStorage.getItem(KEY) || '{}')); } catch (e) {}
+['clash', 'price', 'health', 'qs'].forEach(k => { S[k] = S[k] || {}; });
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-let showAll = false;
+const short = u => u.replace(/^https:\/\//, '');
+let showAll = false, showHealth = false;
+const mine = who => showAll || !S.who || who.includes(S.who);
 
 const ANS = [['done', 'g', 'Done'], ['by', 'a', 'Will do by…'], ['stuck', 'r', 'Stuck, or a question']];
 
-function needCard(it) {
+function needCard(it, shown) {
   const a = S.need[it.n] || {};
   return `<article class="card${it.urg ? ' urg' : ''}" data-n="${it.n}">
-    <div class="ch"><div class="num">${it.n}</div><div>
+    <div class="ch"><div class="num">${shown}</div><div>
       <h3 class="ct">${it.t}</h3>
       <div class="tags">${it.who.map(w => `<span class="tag${w === 'Vic' ? ' v' : ''}">${w}</span>`).join('')}</div>
       <p class="why"><i>Why</i>${it.why}</p>
     </div></div>
     <ol class="how">${it.how.map(h => `<li>${h}</li>`).join('')}</ol>
-    ${it.picks ? `<div class="picks"><p>Keep photos for:</p><div class="chips">${it.picks.map(p =>
+    ${it.jump ? `<a class="jump" href="${it.jump}">Go to Part 2: Prices ↓</a>` : ''}
+    ${it.picks ? `<div class="picks"><p>${it.pickLabel}</p><div class="chips">${it.picks.map(p =>
       `<button type="button" class="chip n" data-pick="${esc(p)}" aria-pressed="${a.pick === p}"><span class="d"></span>${p}</button>`).join('')}</div></div>` : ''}
     <div class="ans">
       <div class="chips"${it.picks ? ' hidden' : ''}>${ANS.map(([k, c, l]) => `<button type="button" class="chip ${c}" data-a="${k}" aria-pressed="${a.a === k}"><span class="d"></span>${l}</button>`).join('')}</div>
@@ -262,9 +380,8 @@ function needCard(it) {
 
 function renderNeed() {
   const box = $('#need');
-  const mine = it => showAll || !S.who || it.who.includes(S.who);
-  const grp = (title, small, list) => list.length ? `<div class="grp">${title}${small ? ` <small>${small}</small>` : ''}</div>${list.map(needCard).join('')}` : '';
-  const vis = NEED.filter(mine);
+  const vis = NEED.filter(it => mine(it.who));
+  const grp = (title, small, list) => list.length ? `<div class="grp">${title}${small ? ` <small>${small}</small>` : ''}</div>${list.map(it => needCard(it, vis.indexOf(it) + 1)).join('')}` : '';
   box.innerHTML = grp('Before the test week', 'the test week waits on these', vis.filter(i => i.urg)) + grp('Before going live', '', vis.filter(i => !i.urg));
   $('[data-subtitle]').textContent = S.who && !showAll
     ? `${S.who}, these ${vis.length} are yours. Each one says why, and how to do it.`
@@ -291,53 +408,155 @@ function renderNeed() {
   });
 }
 
-function renderTeam() {
-  const box = $('#team');
-  const YN = [['yes', 'g', 'Yes'], ['unsure', 'a', 'Not sure'], ['no', 'r', 'No']];
-  box.innerHTML = TEAM.map((q, i) => {
-    const a = S.team[q.id] || {};
-    return `<article class="card q" data-q="${q.id}">
-      <div class="ch"><div class="num">${i + 1}</div><div>
-        <h3 class="ct">${q.t}</h3>
-        ${q.rag ? `<div class="rag"><span style="--c:#B3261E">Red: new, needs a reply</span><span style="--c:#D4A21C">Amber: in progress</span><span style="--c:#3B6B4E">Green: booked</span></div>` : ''}
-      </div></div>
-      <div class="chips">${YN.map(([k, c, l]) => `<button type="button" class="chip ${c}" data-a="${k}" aria-pressed="${a.a === k}"><span class="d"></span>${l}</button>`).join('')}</div>
-      <textarea data-note rows="1" placeholder="Why? (optional)">${esc(a.note || '')}</textarea>
+function renderClash() {
+  const box = $('#clash');
+  box.innerHTML = CLASH.map((c, i) => {
+    const a = S.clash[c.id] || {};
+    return `<article class="card clash" data-c="${c.id}">
+      <div class="ch"><div class="num">${String.fromCharCode(65 + i)}</div><div><h3 class="ct">${c.t}</h3></div></div>
+      <div class="opts">${c.opts.map(([p, where]) => `<button type="button" class="price" data-p="${esc(p)}" aria-pressed="${a.p === p}"><b>${p}</b><small>${where}</small></button>`).join('')}
+        <button type="button" class="price" data-p="other" aria-pressed="${a.p === 'other'}"><b>Neither</b><small>type it below</small></button></div>
+      <ul class="where">${c.links.map(l => `<li><a href="${l}" target="_blank" rel="noopener">${short(l)}</a></li>`).join('')}</ul>
+      <textarea data-note rows="1" placeholder="${a.p === 'other' ? 'The right price' : 'Anything to add? (optional)'}">${esc(a.note || '')}</textarea>
     </article>`;
-  }).join('') + `
-    <article class="card q" data-q="more"><h3 class="ct">What else would you want Erica to do?</h3>
-      <textarea data-free rows="3" placeholder="Anything at all">${esc((S.team.more || {}).note || '')}</textarea></article>
-    <article class="card q" data-q="change"><h3 class="ct">What would you change?</h3>
-      <textarea data-free rows="3" placeholder="Anything at all">${esc((S.team.change || {}).note || '')}</textarea></article>
-    <article class="card q" data-q="there"><h3 class="ct">Who went through this?</h3>
-      <textarea data-free rows="1" placeholder="Names">${esc((S.team.there || {}).note || '')}</textarea></article>`;
+  }).join('');
   $$('.card', box).forEach(card => {
-    const id = card.dataset.q, get = () => (S.team[id] = S.team[id] || {});
+    const id = card.dataset.c, get = () => (S.clash[id] = S.clash[id] || {});
+    $$('[data-p]', card).forEach(b => b.addEventListener('click', () => {
+      const a = get(); a.p = a.p === b.dataset.p ? '' : b.dataset.p;
+      $$('[data-p]', card).forEach(x => x.setAttribute('aria-pressed', x.dataset.p === a.p));
+      const t = $('[data-note]', card); t.placeholder = a.p === 'other' ? 'The right price' : 'Anything to add? (optional)';
+      if (a.p === 'other') t.focus();
+      save(); progress();
+    }));
+    $('[data-note]', card).addEventListener('input', e => { get().note = e.target.value; save(); });
+  });
+}
+
+const priceText = r => r.one
+  ? `<b>${r.one}</b> a session${r.up ? ` · <b>${r.up}</b> for 5 upfront${r.six ? ', 6th free' : ''}` : ''}`
+  : esc(r.text);
+function groupState(g) {
+  const st = g.rows.map(r => (S.price[r.k] || {}).s || '');
+  const wrong = st.filter(s => s === 'no').length, done = st.filter(Boolean).length;
+  return { wrong, done, all: g.rows.length, finished: done === g.rows.length };
+}
+function stateLabel(g) {
+  const s = groupState(g);
+  if (!s.done) return `<span class="state">${s.all} prices</span>`;
+  if (s.finished) return `<span class="state ${s.wrong ? 'bad' : 'ok'}">${s.wrong ? `${s.wrong} wrong` : '✓ All right'}</span>`;
+  return `<span class="state">${s.done} of ${s.all} checked</span>`;
+}
+function renderPrices() {
+  const vis = mine(['Vic']);
+  $('#plistwrap').hidden = !vis;
+  const box = $('#plist');
+  const open = new Set($$('.plist[open]', box).map(d => d.dataset.g));
+  box.innerHTML = PGROUPS.map(g => `<details class="plist" data-g="${g.id}"${open.has(g.id) ? ' open' : ''}>
+      <summary>${g.t} <span data-gs>${stateLabel(g)}</span></summary>
+      ${g.rows.map(r => { const a = S.price[r.k] || {}; return `<div class="prow${a.s === 'no' ? ' wrong' : ''}" data-k="${r.k}">
+        <div><div class="nm">${esc(r.name)}</div><div class="pr">${priceText(r)}</div></div>
+        <div class="bt"><button type="button" class="mini ok" data-s="ok" aria-pressed="${a.s === 'ok'}">Right</button><button type="button" class="mini no" data-s="no" aria-pressed="${a.s === 'no'}">Wrong</button></div>
+        <label class="fix"${a.s === 'no' ? '' : ' hidden'}>Right price: <input type="text" data-fix placeholder="e.g. £60" value="${esc(a.fix || '')}"></label>
+      </div>`; }).join('')}
+      <div class="foot"><button type="button" class="go2" data-rest>The rest are right ✓</button></div>
+    </details>`).join('');
+  $$('.plist', box).forEach(d => {
+    const g = PGROUPS.find(x => x.id === d.dataset.g);
+    const refresh = () => { $('[data-gs]', d).innerHTML = stateLabel(g); progress(); };
+    $$('.prow', d).forEach(row => {
+      const k = row.dataset.k, get = () => (S.price[k] = S.price[k] || {});
+      $$('[data-s]', row).forEach(b => b.addEventListener('click', () => {
+        const a = get(); a.s = a.s === b.dataset.s ? '' : b.dataset.s;
+        $$('[data-s]', row).forEach(x => x.setAttribute('aria-pressed', x.dataset.s === a.s));
+        row.classList.toggle('wrong', a.s === 'no');
+        $('.fix', row).hidden = a.s !== 'no'; if (a.s === 'no') $('[data-fix]', row).focus();
+        save(); refresh();
+      }));
+      $('[data-fix]', row).addEventListener('input', e => { get().fix = e.target.value; save(); });
+    });
+    $('[data-rest]', d).addEventListener('click', () => {
+      g.rows.forEach(r => { const a = (S.price[r.k] = S.price[r.k] || {}); if (!a.s) a.s = 'ok'; });
+      save(); renderPrices(); progress();
+    });
+  });
+}
+
+function renderHealth() {
+  const vis = showHealth || mine(['Helen']);
+  $('#health').hidden = !vis;
+  $('[data-notyou="health"]').hidden = vis;
+  $('a[data-part="health"]').closest('li').hidden = !vis;
+  const YN = [['yes', 'g', 'Yes, send it'], ['change', 'a', 'Change it']];
+  $('#hlist').innerHTML = DATA.health.map((h, i) => {
+    const a = S.health[h.id] || {};
+    return `<article class="card q" data-h="${h.id}">
+      <div class="ch"><div class="num">${i + 1}</div><div><h3 class="ct">${esc(h.q)}</h3></div></div>
+      <blockquote>${esc(h.w)}<span class="src">From <a href="https://${h.src}" target="_blank" rel="noopener">${esc(h.src)}</a></span></blockquote>
+      ${h.check ? `<p class="chk">To check: ${esc(h.check)}</p>` : ''}
+      <div class="chips">${YN.map(([k, c, l]) => `<button type="button" class="chip ${c}" data-a="${k}" aria-pressed="${a.a === k}"><span class="d"></span>${l}</button>`).join('')}</div>
+      <textarea data-note rows="1" placeholder="${a.a === 'change' ? 'How should it say it?' : 'Anything to add? (optional)'}">${esc(a.note || '')}</textarea>
+    </article>`;
+  }).join('');
+  $$('#hlist .card').forEach(card => {
+    const id = card.dataset.h, get = () => (S.health[id] = S.health[id] || {});
     $$('[data-a]', card).forEach(b => b.addEventListener('click', () => {
       const a = get(); a.a = a.a === b.dataset.a ? '' : b.dataset.a;
       $$('[data-a]', card).forEach(x => x.setAttribute('aria-pressed', x.dataset.a === a.a));
+      const t = $('[data-note]', card); t.placeholder = a.a === 'change' ? 'How should it say it?' : 'Anything to add? (optional)';
+      if (a.a === 'change') t.focus();
       save(); progress();
     }));
-    $$('[data-note],[data-free]', card).forEach(t => t.addEventListener('input', e => { get().note = e.target.value; save(); progress(); }));
+    $('[data-note]', card).addEventListener('input', e => { get().note = e.target.value; save(); });
+  });
+}
+
+const qWho = q => q.helen ? ['Helen'] : ['Vic'];
+function renderQs() {
+  const vis = DATA.qs.filter(q => mine(qWho(q)));
+  $('[data-qsub]').innerHTML = (S.who && !showAll ? `${S.who}, ${vis.length} of these are yours${S.who === 'Helen' ? ' (the health ones)' : ''}. ` : '') +
+    'Clients ask these, and the website doesn’t say. Write the answer the way you’d say it to a client. A few words is fine, and skip any you’re not sure of.';
+  let cat = '', html = '';
+  vis.forEach(q => {
+    if (q.cat !== cat) { cat = q.cat; html += `<div class="grp">${esc(cat)}</div>`; }
+    const n = vis.indexOf(q) + 1;
+    html += `<article class="card q" data-q="${q.id}">
+      <div class="ch"><div class="num">${n}</div><div><h3 class="ct">${esc(q.q)}</h3>
+        ${q.helen ? '<div class="tags"><span class="tag">Helen: health</span></div>' : ''}
+        <p class="qd">${esc(q.d)}</p></div></div>
+      <textarea data-note rows="2" placeholder="Your answer">${esc((S.qs[q.id] || {}).note || '')}</textarea>
+    </article>`;
+  });
+  $('#qlist').innerHTML = html;
+  $$('#qlist .card').forEach(card => {
+    const id = card.dataset.q;
+    $('[data-note]', card).addEventListener('input', e => { (S.qs[id] = S.qs[id] || {}).note = e.target.value; save(); progress(); });
   });
 }
 
 function progress() {
-  const vis = NEED.filter(it => showAll || !S.who || it.who.includes(S.who));
-  const n1 = vis.filter(it => (S.need[it.n] || {}).a || (S.need[it.n] || {}).pick).length;
-  const n2 = TEAM.filter(q => (S.team[q.id] || {}).a).length;
-  const tot = vis.length + TEAM.length;
-  $('#progt').textContent = `${n1 + n2} of ${tot} answered`;
-  $('#progi').style.width = Math.round(100 * (n1 + n2) / tot) + '%';
+  const need = NEED.filter(it => mine(it.who)), nA = need.filter(it => (S.need[it.n] || {}).a || (S.need[it.n] || {}).pick).length;
+  const clash = mine(CLASH_WHO) ? CLASH : [], cA = clash.filter(c => (S.clash[c.id] || {}).p).length;
+  const groups = mine(['Vic']) ? PGROUPS : [], gA = groups.filter(g => groupState(g).finished).length;
+  const health = (showHealth || mine(['Helen'])) ? DATA.health : [], hA = health.filter(h => (S.health[h.id] || {}).a).length;
+  const qs = DATA.qs.filter(q => mine(qWho(q))), qA = qs.filter(q => ((S.qs[q.id] || {}).note || '').trim()).length;
+  const done = nA + cA + gA + hA + qA, tot = need.length + clash.length + groups.length + health.length + qs.length;
+  $('#progt').textContent = `${done} of ${tot} answered`;
+  $('#progi').style.width = Math.round(100 * done / Math.max(tot, 1)) + '%';
+  $('[data-count="need"]').textContent = `${nA} of ${need.length}`;
+  $('[data-count="prices"]').textContent = `${cA + gA} of ${clash.length + groups.length}`;
+  $('[data-count="health"]').textContent = `${hA} of ${health.length}`;
+  $('[data-count="qs"]').textContent = `${qA} of ${qs.length}`;
 }
 
+function renderAll() { renderNeed(); renderClash(); renderPrices(); renderHealth(); renderQs(); progress(); }
 function setWho(w) {
-  S.who = S.who === w ? '' : w; showAll = false; save();
+  S.who = S.who === w ? '' : w; showAll = false; showHealth = false; save();
   $$('.whob').forEach(b => b.setAttribute('aria-pressed', b.dataset.who === S.who));
-  renderNeed(); progress();
+  renderAll();
 }
 
-const LABEL = { done: 'Done', by: 'Will do by', stuck: 'Stuck, or a question', yes: 'Yes', unsure: 'Not sure', no: 'No' };
+const LABEL = { done: 'Done', by: 'Will do by', stuck: 'Stuck, or a question', yes: 'Yes, send it', change: 'Change it' };
 function payload() {
   const rows = [];
   NEED.forEach(it => {
@@ -345,20 +564,40 @@ function payload() {
     if (!a || !(a.a || a.note || a.pick)) return;
     rows.push({ section: 'Need', item: `${it.n}. ${it.t}`, answer: [LABEL[a.a] || '', a.pick || ''].filter(Boolean).join(': '), by: a.a === 'by' ? (a.by || '') : '', note: a.note || '' });
   });
-  TEAM.forEach((q, i) => {
-    const a = S.team[q.id];
+  CLASH.forEach((c, i) => {
+    const a = S.clash[c.id];
+    if (!a || !(a.p || a.note)) return;
+    rows.push({ section: 'Two prices', item: `${String.fromCharCode(65 + i)}. ${c.t}`, answer: a.p === 'other' ? 'Neither' : (a.p || ''), by: '', note: a.note || '' });
+  });
+  PGROUPS.forEach(g => {
+    const s = groupState(g);
+    if (!s.done) return;
+    rows.push({ section: 'Prices', item: g.t, answer: `${s.done - s.wrong} right, ${s.wrong} wrong, ${s.all - s.done} not checked`, by: '', note: '' });
+    g.rows.forEach(r => {
+      const a = S.price[r.k] || {};
+      if (a.s === 'no') rows.push({ section: 'Prices', item: `${r.name} (${g.id === 'ldn' ? 'London' : g.id === 'std' ? 'not London' : 'other'})`, answer: 'Wrong',
+        by: '', note: `Erica says: ${r.one ? `${r.one} a session${r.up ? `, ${r.up} for 5 upfront` : ''}` : r.text} | Right price: ${a.fix || '(not given)'}` });
+    });
+  });
+  DATA.health.forEach((h, i) => {
+    const a = S.health[h.id];
     if (!a || !(a.a || a.note)) return;
-    rows.push({ section: 'Team', item: `${i + 1}. ${q.t}`, answer: LABEL[a.a] || '', by: '', note: a.note || '' });
+    rows.push({ section: 'Health', item: `${i + 1}. ${h.q}`, answer: LABEL[a.a] || '', by: '', note: a.note || '' });
   });
-  [['more', 'What else would you want Erica to do?'], ['change', 'What would you change?'], ['there', 'Who went through this?']].forEach(([id, t]) => {
-    const a = S.team[id]; if (a && a.note) rows.push({ section: 'Team', item: t, answer: '', by: '', note: a.note });
+  DATA.qs.forEach((q, i) => {
+    const a = S.qs[q.id];
+    if (!a || !(a.note || '').trim()) return;
+    rows.push({ section: 'Question', item: `${i + 1}. ${q.q}`, answer: a.note.trim(), by: '', note: '' });
   });
-  return { from: S.who || 'Not given', email: S.email || '', rows, hp: $('#hp').value, page: 'laserhq-answers-v1' };
+  return { from: S.who || 'Not given', email: S.email || '', rows, hp: $('#hp').value, page: 'laserhq-answers-v2' };
 }
 
 function asText(p) {
-  return `LaserHQ answers from ${p.from}\n\n` + p.rows.map(r =>
-    `${r.section === 'Need' ? 'NEED' : 'TEAM'} ${r.item}\n   ${r.answer || '(no answer)'}${r.by ? ' (by ' + r.by + ')' : ''}${r.note ? '\n   Note: ' + r.note : ''}`).join('\n\n');
+  let sec = '';
+  return `LaserHQ answers from ${p.from}${p.email ? ' (' + p.email + ')' : ''}\n` + p.rows.map(r => {
+    const head = r.section !== sec ? `\n== ${(sec = r.section).toUpperCase()} ==\n` : '';
+    return `${head}${r.item}\n   ${r.answer || '(no answer)'}${r.by ? ' (by ' + r.by + ')' : ''}${r.note ? '\n   ' + (r.section === 'Prices' ? '' : 'Note: ') + r.note : ''}`;
+  }).join('\n');
 }
 
 async function send() {
@@ -367,8 +606,22 @@ async function send() {
   if (!p.rows.length) { st.className = 'status bad'; st.textContent = 'Nothing to send yet. Tap an answer first.'; return; }
   if (!S.who) { st.className = 'status bad'; st.textContent = 'Tap “I’m Helen” or “I’m Vic” at the top first.'; window.scrollTo({ top: 0, behavior: 'smooth' }); return; }
   if (!ENDPOINT) {
-    location.href = 'mailto:tom@withtomoni.com?subject=' + encodeURIComponent('LaserHQ answers from ' + p.from) + '&body=' + encodeURIComponent(asText(p));
-    st.className = 'status ok'; st.textContent = 'Your email app should open with your answers. Press send there.';
+    const text = asText(p), subject = encodeURIComponent('LaserHQ answers from ' + p.from);
+    const full = 'mailto:tom@withtomoni.com?subject=' + subject + '&body=' + encodeURIComponent(text);
+    if (full.length < 7000) {
+      location.href = full;
+      st.className = 'status ok'; st.textContent = 'Your email app should open with your answers in it. Press Send there.';
+      return;
+    }
+    // Too long for an email link: copy the answers, open a short email, and ask for a paste.
+    let copied = false;
+    try { await navigator.clipboard.writeText(text); copied = true; } catch (e) {}
+    if (copied) {
+      location.href = 'mailto:tom@withtomoni.com?subject=' + subject + '&body=' + encodeURIComponent('My answers are below.\n\n');
+      st.className = 'status ok'; st.textContent = 'Your answers are copied. In the email that opens, press and hold (or right-click), choose Paste, then Send.';
+    } else {
+      st.className = 'status bad'; st.textContent = 'That’s a lot of answers for one email. Send what you have in two goes, or message Tom on WhatsApp.';
+    }
     return;
   }
   go.disabled = true; go.textContent = 'Sending…'; st.className = 'status'; st.textContent = '';
@@ -385,11 +638,12 @@ async function send() {
 
 $$('.whob').forEach(b => b.addEventListener('click', () => setWho(b.dataset.who)));
 $$('.whob').forEach(b => b.setAttribute('aria-pressed', b.dataset.who === S.who));
-$('[data-showall]').addEventListener('click', () => { showAll = !showAll; renderNeed(); progress(); });
+$('[data-showall]').addEventListener('click', () => { showAll = !showAll; renderAll(); });
+$('[data-showpart="health"]').addEventListener('click', () => { showHealth = true; renderHealth(); progress(); $('#health').scrollIntoView({ behavior: 'smooth' }); });
 $('#email').value = S.email || '';
 $('#email').addEventListener('input', e => { S.email = e.target.value.trim(); save(); });
 $('#go').addEventListener('click', send);
-renderNeed(); renderTeam(); progress();
+renderAll();
 if (S.sent) { const st = $('#status'); st.className = 'status ok'; st.textContent = `Last sent to Tom ${new Date(S.sent).toLocaleString('en-GB', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' })}. Change anything and send again.`; }
 </script>
 </body>
