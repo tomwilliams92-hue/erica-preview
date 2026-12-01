@@ -36,15 +36,15 @@ label.f{display:block;font-size:17px;font-weight:700;margin:16px 0 0}
 .txt:focus{outline:none;border-color:var(--accent)}
 .tick{display:flex;gap:14px;align-items:flex-start;margin:20px 0 0;padding:14px;border-radius:12px;background:var(--accent-soft);font-weight:700;cursor:pointer}
 .tick input{width:28px;height:28px;flex:none;margin:0;accent-color:var(--accent)}
-.note{font-size:16px;color:var(--body);margin:12px 0 0}
+.note{font-size:17px;color:var(--ink);margin:12px 0 0}
 .go{font:inherit;font-size:22px;font-weight:900;width:100%;min-height:62px;margin:20px 0 0;border:0;border-radius:14px;background:var(--accent);color:#fff;cursor:pointer}
 .go:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
-.status{font-size:18px;font-weight:700;margin:14px 0 0;min-height:1em}
+.status{font-size:18px;font-weight:700;margin:14px 0 0} .status:empty{display:none}
 .status.ok{color:var(--green)} .status.bad{color:var(--red)}
 .after{display:none;margin-top:12px;padding:14px;border-radius:12px;background:var(--green-soft);font-size:17px}
 .after.on{display:block}
 .copy{font:inherit;font-size:17px;font-weight:700;margin-top:10px;min-height:48px;padding:0 18px;border:2px solid var(--green);border-radius:12px;background:#fff;color:var(--green);cursor:pointer}
-footer{font-size:16px;color:var(--body);padding:10px 0 50px}
+footer{font-size:17px;color:var(--ink);padding:10px 0 50px}
 @media (max-width:600px){body{font-size:18px} h1{font-size:34px} h2{font-size:25px}}
 </style>
 </head>
@@ -61,8 +61,8 @@ footer{font-size:16px;color:var(--body);padding:10px 0 50px}
 
   <section class="sign" id="sign">
     <h2>Sign here<span class="dot">.</span></h2>
-    <label class="f">Your full name<input class="txt" id="name" autocomplete="name" placeholder="Helen Quayle"></label>
-    <label class="f">Your role<input class="txt" id="role" value="Director"></label>
+    <label class="f">Your full name<input class="txt" id="name" autocomplete="name" placeholder="Type your full name"></label>
+    <label class="f">Your role (change it if you need to)<input class="txt" id="role" value="Director"></label>
     <label class="tick"><input type="checkbox" id="agree"><span>I agree to this agreement on behalf of LaserHQ Limited.</span></label>
     <p class="note">Typing your name and ticking the box counts as your signature. Pressing the button opens an email to Tom with your signature in it. Just press Send.</p>
     <button type="button" class="go" id="go">Sign and email Tom</button>
@@ -100,6 +100,7 @@ $('#go').addEventListener('click', () => {
   location.href = 'mailto:tom@withtomoni.com?subject=' + encodeURIComponent('LaserHQ agreement signed') + '&body=' + encodeURIComponent(text);
   st.className = 'status ok'; st.textContent = 'Your email should open with your signature in it. Press Send there.';
   $('#after').classList.add('on');
+  setTimeout(() => $('#after').scrollIntoView({ behavior: 'smooth', block: 'end' }), 400);
 });
 $('#copy').addEventListener('click', async e => {
   const b = e.currentTarget;
