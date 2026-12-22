@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>LaserHQ: round two, the last answers Erica needs</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#1A1A1A;--body:#4A4640;--paper:#FFFFFF;--off:#F5F3EF;--rule:#E2DED8;
+  --accent:#3D3A7A;--accent-soft:#ECEBF4;--green:#3B6B4E;--green-soft:#E8F0EA;
+  --amber:#8A6A10;--amber-soft:#FBF3DC;--red:#B3261E;--red-soft:#FBE9E7;
+  --type:"Zen Kaku Gothic New",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--off);color:var(--ink);font-family:var(--type);font-size:19px;line-height:1.5}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+header.top{background:var(--paper);border-bottom:1px solid var(--rule)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:14px;padding-bottom:14px}
+header.top img{height:46px;width:auto;display:block}
+header.top span{font-size:15px;color:var(--body);font-weight:700}
+.hero{padding:40px 0 8px}
+.eyebrow{font-size:14px;letter-spacing:.14em;text-transform:uppercase;font-weight:900;color:var(--accent)}
+h1{font-size:44px;line-height:1.1;font-weight:900;margin:10px 0 14px;text-wrap:balance}
+h1 .dot,h2 .dot{color:var(--accent)}
+.lead{font-size:21px;color:var(--body);margin:0 0 6px;max-width:640px}
+.who{margin:26px 0 6px}
+.who p{font-size:17px;font-weight:700;margin:0 0 10px}
+.who .btns{display:flex;gap:12px;flex-wrap:wrap}
+.whob{font:inherit;font-size:21px;font-weight:900;padding:14px 28px;min-height:58px;border-radius:999px;border:2px solid var(--rule);background:var(--paper);color:var(--ink);cursor:pointer}
+.whob[aria-pressed="true"][data-who="Helen"]{background:var(--accent);border-color:var(--accent);color:#fff}
+.whob[aria-pressed="true"][data-who="Vic"]{background:var(--green);border-color:var(--green);color:#fff}
+.whob[aria-pressed="true"]:before{content:"✓ "}
+.safe{display:flex;gap:12px;align-items:flex-start;margin:22px 0 0;padding:14px 18px;background:var(--red-soft);border:2px solid var(--red);border-radius:12px;font-size:17px}
+.safe b{display:block;font-size:18px}
+.safe .ic{flex:none;width:28px;height:28px;margin-top:2px}
+h2{font-size:34px;font-weight:900;line-height:1.15;margin:52px 0 6px;text-wrap:balance}
+.sub{font-size:18px;color:var(--body);margin:0 0 16px}
+.grp{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;font-size:22px;font-weight:900;margin:30px 0 12px;padding-bottom:8px;border-bottom:3px solid var(--ink)}
+.grp small{font-size:16px;font-weight:700;color:var(--red)}
+.card{background:var(--paper);border:1px solid var(--rule);border-radius:16px;padding:20px 20px 18px;margin:0 0 14px}
+.card[hidden]{display:none}
+.ch{display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:start}
+.num{width:42px;height:42px;border-radius:50%;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;font-size:19px;font-weight:900}
+.urg .num{background:var(--red);color:#fff}
+.ct{font-size:23px;font-weight:900;line-height:1.25;margin:4px 0 4px;text-wrap:balance}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin:2px 0 6px}
+.tag{font-size:14px;font-weight:900;padding:2px 10px;border-radius:999px;background:var(--accent-soft);color:var(--accent)}
+.tag.v{background:var(--green-soft);color:var(--green)}
+.why{font-size:17px;color:var(--body);margin:0}
+.why i{font-style:normal;font-size:14px;letter-spacing:.12em;text-transform:uppercase;font-weight:900;color:var(--accent);margin-right:8px}
+ol.how{margin:14px 0 0;padding:14px 16px 14px 44px;background:var(--off);border-radius:12px;font-size:18px}
+ol.how li{margin:0 0 6px;padding-left:4px}
+ol.how li:last-child{margin-bottom:0}
+ol.how li::marker{font-weight:900;color:var(--accent)}
+ol.how b{font-weight:900}
+.ans{margin:16px 0 0}
+.chips{display:flex;gap:10px;flex-wrap:wrap}
+.chips[hidden]{display:none}
+.chip{font:inherit;font-size:18px;font-weight:900;min-height:54px;padding:10px 20px;border-radius:999px;border:2px solid var(--rule);background:var(--paper);color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;gap:8px}
+.chip .d{width:14px;height:14px;border-radius:50%;flex:none}
+.chip.g .d{background:var(--green)} .chip.a .d{background:#D4A21C} .chip.r .d{background:var(--red)} .chip.n .d{background:var(--accent)}
+.chip[aria-pressed="true"].g{background:var(--green);border-color:var(--green);color:#fff}
+.chip[aria-pressed="true"].a{background:var(--amber-soft);border-color:#D4A21C;color:var(--ink)}
+.chip[aria-pressed="true"].r{background:var(--red);border-color:var(--red);color:#fff}
+.chip[aria-pressed="true"].n{background:var(--accent);border-color:var(--accent);color:#fff}
+.chip[aria-pressed="true"] .d{background:#fff}
+.chip[aria-pressed="true"].a .d{background:#D4A21C}
+.by{display:none;align-items:center;gap:10px;margin:12px 0 0;font-size:18px;font-weight:700}
+.by.on{display:flex}
+.by input{font:inherit;font-size:18px;padding:10px 12px;min-height:50px;border:2px solid var(--rule);border-radius:10px;background:var(--paper);color:var(--ink)}
+.picks{margin:14px 0 0}
+.picks p{font-size:16px;font-weight:700;margin:0 0 8px;color:var(--body)}
+textarea,input.txt{width:100%;font:inherit;font-size:18px;padding:12px 14px;border:2px solid var(--rule);border-radius:12px;background:var(--paper);color:var(--ink);margin-top:12px}
+textarea{min-height:64px;resize:vertical}
+textarea:focus,input:focus{outline:3px solid var(--accent-soft);border-color:var(--accent)}
+.q{display:grid;gap:12px}
+.q .ct{font-size:21px;margin:0}
+.q .eg{font-size:16px;color:var(--body);margin:-6px 0 0}
+.rag{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 0}
+.rag span{display:inline-flex;align-items:center;gap:6px;font-size:15px;font-weight:700;padding:4px 10px;border-radius:999px;background:var(--off)}
+.rag span:before{content:"";width:12px;height:12px;border-radius:50%;background:var(--c)}
+.send{background:var(--paper);border:2px solid var(--accent);border-radius:18px;padding:24px 20px;margin:44px 0 30px}
+.send h2{margin:0 0 6px;font-size:30px}
+.send label{display:block;font-size:17px;font-weight:700;margin:16px 0 0}
+.send label input{margin-top:6px}
+.go{font:inherit;font-size:22px;font-weight:900;width:100%;min-height:62px;margin:20px 0 0;border:0;border-radius:14px;background:var(--accent);color:#fff;cursor:pointer}
+.go:disabled{opacity:.6;cursor:wait}
+.status{font-size:18px;font-weight:700;margin:14px 0 0;min-height:1em}
+.status.ok{color:var(--green)} .status.bad{color:var(--red)}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.bar{position:sticky;bottom:0;z-index:5;background:#fff;border-top:2px solid var(--rule);box-shadow:0 -6px 16px rgba(0,0,0,.06)}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+.prog{flex:1;min-width:0}
+.prog b{font-size:17px}
+.track{height:10px;border-radius:999px;background:var(--off);margin-top:6px;overflow:hidden}
+.track i{display:block;height:100%;width:0;background:var(--green);border-radius:999px;transition:width .3s}
+.bar a{flex:none;font-size:17px;font-weight:900;color:#fff;background:var(--accent);text-decoration:none;padding:12px 18px;border-radius:12px;min-height:48px;display:inline-flex;align-items:center}
+.showall{font:inherit;font-size:16px;font-weight:700;background:none;border:0;color:var(--accent);text-decoration:underline;cursor:pointer;padding:6px 0;margin-top:8px}
+footer{font-size:15px;color:var(--body);padding:10px 0 40px}
+button:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+@media (max-width:600px){
+  body{font-size:18px}
+  h1{font-size:34px}
+  h2{font-size:28px}
+  .lead{font-size:19px}
+  .card{padding:16px 14px}
+  .ch{grid-template-columns:38px 1fr;gap:10px}
+  .num{width:36px;height:36px;font-size:17px}
+  .ct{font-size:21px}
+  ol.how{padding-left:36px;font-size:17px}
+  .chip{font-size:17px;padding:10px 16px;flex:1 1 auto;justify-content:center}
+  header.top img{height:38px}
+  header.top span{font-size:13px}
+  .bar a{font-size:16px;padding:10px 14px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* Round 2: health answers to approve, and the open questions */
+.jump{display:inline-flex;align-items:center;gap:6px;margin:12px 0 0;font-size:17px;font-weight:900;color:var(--accent)}
+.toc{display:flex;flex-direction:column;gap:8px;margin:22px 0 0;padding:0;list-style:none;counter-reset:p}
+.toc a{display:flex;align-items:center;gap:12px;padding:12px 16px;background:var(--paper);border:1px solid var(--rule);border-radius:12px;color:var(--ink);text-decoration:none;font-weight:700;font-size:18px}
+.toc a:before{counter-increment:p;content:counter(p);flex:none;width:30px;height:30px;border-radius:50%;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;font-weight:900;font-size:16px}
+.toc a span{margin-left:auto;flex:none;white-space:nowrap;font-size:15px;font-weight:700;color:var(--body);padding-left:10px}
+.toc a[hidden]{display:none}
+.clash .opts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:14px 0 0}
+.price{font:inherit;min-height:64px;min-width:120px;padding:8px 22px;border-radius:14px;border:2px solid var(--rule);background:var(--paper);color:var(--ink);cursor:pointer;text-align:left}
+.price b{display:block;font-size:26px;font-weight:900;line-height:1.1}
+.price small{display:block;font-size:15px;color:var(--ink);font-weight:500;margin-top:4px;line-height:1.35}
+.price[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:#fff}
+.price[aria-pressed="true"] small{color:#fff}
+.price[aria-pressed="true"] b:before{content:"✓ "}
+.where{margin:12px 0 0;padding:0;list-style:none;font-size:16px;color:var(--body)}
+.where li{margin:0 0 4px}
+.where a{color:var(--accent);font-weight:700;overflow-wrap:anywhere}
+.plist{background:var(--paper);border:1px solid var(--rule);border-radius:16px;margin:0 0 14px;overflow:hidden}
+.plist summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:12px;padding:18px 20px;font-size:21px;font-weight:900}
+.plist summary::-webkit-details-marker{display:none}
+.plist summary:after{content:"Open";margin-left:auto;flex:none;font-size:15px;font-weight:900;color:var(--accent);background:var(--accent-soft);padding:6px 14px;border-radius:999px}
+.plist[open] summary:after{content:"Close"}
+.plist .state{white-space:nowrap;font-size:15px;font-weight:900;padding:3px 10px;border-radius:999px;background:var(--off);color:var(--body);flex:none}
+.plist .state.ok{background:var(--green-soft);color:var(--green)}
+.plist .state.bad{background:var(--red-soft);color:var(--red)}
+.prow{display:grid;grid-template-columns:1fr auto;gap:6px 14px;align-items:center;padding:12px 20px;border-top:1px solid var(--rule)}
+.prow .nm{font-size:18px;font-weight:700;line-height:1.3}
+.prow .pr{font-size:16px;color:var(--body);margin-top:2px}
+.prow .pr b{color:var(--ink);font-size:18px}
+.prow .bt{display:flex;gap:6px}
+.mini{font:inherit;font-size:16px;font-weight:900;min-height:44px;padding:6px 14px;border-radius:999px;border:2px solid var(--rule);background:var(--paper);color:var(--ink);cursor:pointer}
+.mini.ok[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:#fff}
+.mini.no[aria-pressed="true"]{background:var(--red);border-color:var(--red);color:#fff}
+.prow.wrong{background:var(--red-soft)}
+.prow .fix{grid-column:1/-1;display:flex;align-items:center;gap:10px;font-size:17px;font-weight:900;color:var(--red)}
+.prow .fix[hidden]{display:none}
+.prow .fix input{flex:1;min-width:0;font:inherit;font-size:18px;font-weight:400;padding:10px 12px;border:2px solid var(--red);border-radius:10px;background:var(--paper);color:var(--ink)}
+.plist .foot{display:flex;justify-content:flex-end;padding:12px 20px;border-top:1px solid var(--rule);background:var(--off)}
+.go2{font:inherit;font-size:17px;font-weight:900;min-height:48px;padding:8px 18px;border-radius:12px;border:0;background:var(--green);color:#fff;cursor:pointer}
+blockquote{margin:12px 0 0;padding:12px 16px;background:var(--off);border-left:4px solid var(--accent);border-radius:0 12px 12px 0;font-size:18px}
+.src{display:block;margin-top:8px;font-size:15px;color:var(--body)}
+.src a{color:var(--accent);font-weight:700;overflow-wrap:anywhere}
+.chk{margin:10px 0 0;font-size:16px;font-weight:700;color:var(--amber)}
+.qd{font-size:16px;color:var(--body);margin:2px 0 0}
+.fbcard{background:var(--accent);color:#fff;border-radius:18px;padding:26px 22px;margin:0 0 14px}
+.fbcard h3{font-size:26px;font-weight:900;line-height:1.2;margin:0 0 8px}
+.fbcard p{margin:0 0 4px;font-size:18px}
+.fbcard ol{margin:14px 0 18px;padding-left:26px;font-size:18px}
+.fbcard ol li{margin:0 0 6px}
+.fbgo{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:62px;padding:12px 26px;border-radius:14px;background:#fff;color:var(--accent);font-size:21px;font-weight:900;text-decoration:none}
+.fbcard .alt{display:block;margin-top:14px;font-size:16px;color:#fff}
+.notyou{font-size:17px;color:var(--body);margin:0 0 10px}
+textarea::placeholder,input::placeholder{color:#76706A;opacity:1}
+@media (max-width:600px){
+ .prow{padding:12px 14px}
+ .plist summary{padding:16px 14px;font-size:19px;flex-wrap:wrap}
+ .plist summary [data-gs]{order:3;flex-basis:100%}
+ .clash .opts{grid-template-columns:1fr}
+ .toc a{font-size:17px;padding:10px 12px}
+ .toc a span{font-size:14px}
+ .fbgo{width:100%}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><img src="laserhq-logo.png" alt="LaserHQ" width="360" height="187"><span>From Tom at Tomoni</span></div></header>
+
+
+<main class="wrap">
+  <section class="hero">
+    <h1>Round two: the last answers Erica needs<span class="dot">.</span></h1>
+    <p class="lead">Thank you for the first lot. Erica is already using them. These are the ones still waiting. It works the same way as before: tap your answers as you go, then press <b>Send to Tom</b> at the bottom. Your answers stay here if you come back later, so it doesn't need doing in one go.</p>
+
+    <div class="who">
+      <p>Who's answering?</p>
+      <div class="btns">
+        <button type="button" class="whob" data-who="Helen" aria-pressed="false">I'm Helen</button>
+        <button type="button" class="whob" data-who="Vic" aria-pressed="false">I'm Vic</button>
+      </div>
+    </div>
+
+    <ol class="toc">
+      <li><a href="#health" data-part="health">Answers to say yes to <span data-count="health"></span></a></li>
+      <li><a href="#questions">Questions only you can answer <span data-count="qs"></span></a></li>
+    </ol>
+  </section>
+
+  <section id="health" data-part="health">
+    <h2>1. Answers to say yes to<span class="dot">.</span></h2>
+    <p class="sub" data-hsub></p>
+    <div id="hlist"></div>
+  </section>
+  <p class="notyou" data-notyou="health" hidden>Part 1 is Helen's: <span data-hcount></span> answers to say yes to. <button type="button" class="showall" data-showpart="health">Show it anyway</button></p>
+
+  <h2 id="questions"><span data-qnum>2</span>. Questions only you can answer<span class="dot">.</span></h2>
+  <p class="sub" data-qsub></p>
+  <div id="qlist"></div>
+  <button type="button" class="showall" data-showall hidden>Show everyone's questions</button>
+
+  <section class="send" id="send">
+    <h2>Send to Tom<span class="dot">.</span></h2>
+    <p class="sub" style="margin:0">You can change answers and send again at any time.</p>
+    <label>Your email, so I can reply (optional)
+      <input class="txt" type="email" id="email" autocomplete="email" placeholder="name@laserhq.co.uk">
+    </label>
+    <div class="hp" aria-hidden="true"><label>Leave this empty <input type="text" id="hp" tabindex="-1" autocomplete="off"></label></div>
+    <button type="button" class="go" id="go">Send to Tom</button>
+    <p class="status" id="status" role="status" aria-live="polite"></p>
+  </section>
+  <footer>Questions? Message Tom on WhatsApp any time.</footer>
+</main>
+
+<div class="bar"><div class="wrap">
+  <div class="prog"><b id="progt">0 answered</b><div class="track"><i id="progi"></i></div></div>
+  <a href="#send">Send to Tom ↓</a>
+</div></div>
+
+<script>
+// Answers are saved to Tom's Google Sheet through this web address. Until it is set, Send opens an email instead.
+const ENDPOINT = '';
+const KEY = 'lhq-answers-r2';
+const DATA = {"health":[{"id":"suitability-tan-or-sunburn","cat":"Suitability","q":"Can I have laser hair removal if I have a tan or sunburn?","w":"We can treat tanned skin as long as the tan isn’t active in the skin, so we ask for no sun exposure for at least 2 weeks before a session. For a recent tan or sunburn, a therapist decides.","src":"laserhq.co.uk/pages/laser-hair-removal","check":""},{"id":"suitability-pregnancy","cat":"Suitability","q":"Can I have laser hair removal while I'm pregnant?","w":"Whilst you are pregnant, we would recommend that it is best to wait until 3 months post-pregnancy before having any treatments. This will allow time for your hormones to regulate so that you can get the best out of your treatments. It has also never been tested whether laser treatments are safe or unsafe during pregnancy.","src":"laserhq.co.uk/pages/laser-hair-removal","check":""},{"id":"suitability-medication","cat":"Suitability","q":"Can I have laser hair removal if I'm on medication?","w":"At your consultation, we will always ask if you are taking any medication. If you are, we would always advise that you check with your GP first that you are safe for the treatment. Some medications can cause light sensitive reactions, and this treatment would be unsuitable for those.","src":"laserhq.co.uk/pages/laser-hair-removal","check":""},{"id":"suitability-roaccutane","cat":"Suitability","q":"Can I have laser hair removal if I'm taking Roaccutane?","w":"A minimum clearance period of 6 months after recent use of Roaccutane (isotretinoin) is usually required before laser treatment can begin. Your practitioner will review this at your consultation.","src":"laserhq.co.uk/blogs/news/getting-laser-ready-for-summer-your-pre-season-checklist","check":""},{"id":"suitability-skin-conditions","cat":"Suitability","q":"Can I have laser hair removal if I have eczema or psoriasis?","w":"We would not recommend that you have laser treatment during a flare-up of your skin condition. If you have eczema, rosacea or psoriasis in the area being treated, please wait until it has calmed down before proceeding. If you have a known skin condition that is being treated medically, please talk with your doctor or skin specialist about your intention to get laser hair removal.","src":"laserhq.co.uk/blogs/news/can-laser-hair-removal-help-to-get-rid-of-acne","check":""},{"id":"suitability-darker-skin","cat":"Suitability","q":"Is laser hair removal safe for my darker skin?","w":"Yes, our Primelase Excellence uses Blend technology, which combines three different wavelengths, so we can safely treat every skin type. A patch test and consultation is required first.","src":"laserhq.co.uk/pages/laser-hair-removal","check":""},{"id":"suitability-light-hair","cat":"Suitability","q":"Will laser hair removal work on my blonde, grey or red hair?","w":"Laser targets the pigment in the hair, so very light hair responds less well, and as there is no or little pigment in red and grey hair, this cannot be treated as successfully. Some lighter hair clients do receive results but it can be a longer process. We can test your hair at your consultation and patch test and say if the treatment will be right for you.","src":"laserhq.co.uk/pages/laser-hair-removal","check":""},{"id":"suitability-scars","cat":"Suitability","q":"Can I have laser hair removal if I have a scar in the area?","w":"Yes, as long as the scar is fully healed, which can take up to 3 months. Our therapists will be able to check this for you at your consultation.","src":"laserhq.co.uk/pages/laser-hair-removal","check":""},{"id":"before-sun-and-sunbeds","cat":"Before treatment","q":"How long before a laser hair removal session do I need to stay out of the sun?","w":"Please avoid the sun and sunbeds for at least 2 weeks before a session.","src":"laserhq.co.uk/pages/laser-hair-removal","check":""},{"id":"before-shaving","cat":"Before treatment","q":"Do I need to shave before my laser hair removal session?","w":"Yes, please shave the area before your session, as the laser needs shaven follicles for it to work properly. Please don't shave immediately before, as it can cause cuts and irritation that should be allowed to heal. We usually say about 24 hours before your visit is perfect.","src":"laserhq.co.uk/pages/newcastle","check":""},{"id":"before-waxing-threading-epilating","cat":"Before treatment","q":"Do I need to stop waxing, threading or epilating before I start laser hair removal?","w":"Waxing, threading, epilating and depilatory creams all remove the root, leaving the laser with nothing to target. These methods must be stopped at least 4 weeks before your first session and avoided entirely throughout your treatment course.","src":"laserhq.co.uk/blogs/news/getting-laser-ready-for-summer-your-pre-season-checklist","check":""},{"id":"before-fake-tan","cat":"Before treatment","q":"Can I wear fake tan before my laser hair removal session?","w":"Please refrain from applying any false tan for at least 7 days before your treatment, and make sure any tan residue is completely removed from your skin before treatment.","src":"laserhq.co.uk/pages/laser-hair-removal","check":""},{"id":"before-fake-tan-still-visible","cat":"Before treatment","q":"What happens if I still have fake tan on when I arrive for my session?","w":"If false tan is visible, our therapists will be unable to perform the treatment at that time, and you will be charged 50% of your treatment cost.","src":"laserhq.co.uk/pages/laser-hair-removal","check":""},{"id":"before-retinol-and-acids","cat":"Before treatment","q":"Do I need to stop using retinol or acids before laser hair removal?","w":"Skincare containing retinol, retinoids, AHAs or BHAs should usually be paused for 2 to 4 weeks before each session, depending on its strength. Your therapist can advise.","src":"laserhq.co.uk/blogs/news/getting-laser-ready-for-summer-your-pre-season-checklist","check":""},{"id":"before-products-on-the-day","cat":"Before treatment","q":"Can I wear make-up, deodorant or moisturiser to my laser hair removal session?","w":"Please arrive with clean, product-free skin, with no moisturiser, deodorant, fake tan or SPF on the area being treated.","src":"laserhq.co.uk/blogs/news/getting-laser-ready-for-summer-your-pre-season-checklist","check":""},{"id":"before-what-to-wear","cat":"Before treatment","q":"What should I wear to my laser hair removal appointment?","w":"Please wear loose, comfortable clothing to your appointment, particularly if you are having legs, underarms or the bikini area treated.","src":"laserhq.co.uk/blogs/news/getting-laser-ready-for-summer-your-pre-season-checklist","check":""},{"id":"before-caffeine-alcohol-painkillers","cat":"Before treatment","q":"Can I drink coffee or alcohol, or take painkillers, before my laser hair removal session?","w":"Please avoid caffeine, alcohol, Aspirin and Ibuprofen for 24 hours beforehand, as these can increase sensitivity.","src":"laserhq.co.uk/blogs/news/getting-laser-ready-for-summer-your-pre-season-checklist","check":""},{"id":"before-preparing-in-general","cat":"Before treatment","q":"How should I prepare for my laser treatment?","w":"Our team will give you clear guidance before, during and after your appointment. It is extremely important that you follow the pre-treatment care guidelines we give you, as they are designed to ensure your safety, optimise your results and minimise the risk of any adverse reactions or complications.","src":"laserhq.co.uk/pages/terms-conditions","check":""},{"id":"aftercare-sun","cat":"Aftercare","q":"How long do I need to stay out of the sun after laser hair removal?","w":"Please avoid the sun and sunbeds for at least 2 weeks after a session.","src":"laserhq.co.uk/pages/laser-hair-removal","check":""},{"id":"aftercare-how-skin-looks","cat":"Aftercare","q":"What will my skin look and feel like after laser hair removal?","w":"The area may look a little pink or feel warm afterwards, similar to mild sunburn.","src":"laserhq.co.uk/pages/leeds","check":""},{"id":"aftercare-how-long-redness-lasts","cat":"Aftercare","q":"How long will the redness last after laser hair removal?","w":"The area may look a little pink or feel warm for a few hours, similar to mild sunburn.","src":"laserhq.co.uk/pages/leeds","check":""},{"id":"aftercare-spf","cat":"Aftercare","q":"What SPF should I use while I'm having laser hair removal?","w":"We recommend a high-factor sun cream, at least SPF50, throughout your course.","src":"laserhq.co.uk/pages/laser-hair-removal","check":""},{"id":"aftercare-heat-and-exercise","cat":"Aftercare","q":"Can I have a hot bath or go to the gym after laser hair removal?","w":"Please avoid hot baths, saunas and the gym for 24–48 hours after your session.","src":"laserhq.co.uk/pages/leeds","check":""},{"id":"aftercare-swimming","cat":"Aftercare","q":"Can I go swimming after laser hair removal?","w":"We'd recommend you avoid swimming pools and hot tubs for a few days after treatment.","src":"laserhq.co.uk/blogs/news/guide-to-going-in-the-sun-pre-and-post-laser-hair-removal","check":""},{"id":"aftercare-shaving-between-sessions","cat":"Aftercare","q":"Can I shave, wax or pluck between my laser hair removal sessions?","w":"Shaving is fine between sessions. Please don't wax, pluck or bleach at all if you're planning on having more laser treatment in the near future.","src":"laserhq.co.uk/blogs/news/what-to-expect-after-your-first-laser-hair-removal-session","check":""},{"id":"aftercare-shedding","cat":"Aftercare","q":"When will the hairs fall out after my laser hair removal session?","w":"Treated hairs shed in the 1 to 3 weeks after each session.","src":"laserhq.co.uk/pages/laser-hair-removal","check":""},{"id":"aftercare-exfoliating","cat":"Aftercare","q":"Can I exfoliate after laser hair removal?","w":"Gently exfoliating the treated area with a soft washcloth or scrub can help remove the shedding hairs more quickly. Please avoid aggressive scrubbing, which can irritate the skin.","src":"laserhq.co.uk/blogs/news/when-does-your-hair-fall-out-after-laser-hair-removal","check":""},{"id":"aftercare-reaction-contact-clinic","cat":"Aftercare","q":"What should I do if my skin stays red or sore, or I have a reaction after my treatment?","w":"In the unlikely event of an adverse reaction, please notify the clinic as soon as possible. This allows our team to assess the situation promptly, provide appropriate aftercare advice and, where necessary, recommend further clinical support or review.","src":"laserhq.co.uk/pages/terms-conditions","check":""},{"id":"aftercare-fake-tan","cat":"Aftercare","q":"How soon after laser hair removal can I put fake tan on?","w":"Fake tan can be applied 24 hours after your treatment.","src":"laserhq.co.uk/pages/laser-hair-removal","check":""},{"id":"co2-what-it-treats","cat":"CO2 fractional laser","q":"What is CO₂ fractional laser and what can it help with?","w":"CO₂ fractional laser is a skin resurfacing laser. It can help with fine lines and wrinkles, crepey skin and laxity, acne scarring and surgical scars, stretch marks, uneven texture and enlarged pores, and sun damage and pigmentation. Our full CO₂ treatment can be used on the face, the eye area (upper and lower lids), the neck and décolletage, as well as on scars and stretch marks.","src":"laserhq.co.uk/pages/co2-fractional-laser-treatment","check":""},{"id":"co2-baby","cat":"CO2 fractional laser","q":"What is Baby CO₂ and how is it different from full CO₂?","w":"Baby CO₂ is a softer, low-intensity version of our CO₂ treatment, designed to boost collagen and refresh your skin texture. It takes around 20 minutes. Full CO₂ works more deeply, and we'll help you decide which is the better fit for you.","src":"laserhq.co.uk/pages/co2-fractional-laser-treatment","check":""},{"id":"co2-downtime","cat":"CO2 fractional laser","q":"What is the downtime after full CO₂ fractional laser?","w":"Straight after full CO₂ treatment, skin feels like mild sunburn. Over the next few days it may feel tight, look slightly swollen and turn bronzed or rough, and this skin naturally sheds around days 5–8. Most people are back to normal activities within 5–7 days, so plan treatment around any important events.","src":"laserhq.co.uk/pages/co2-fractional-laser-treatment","check":""},{"id":"co2-who-performs","cat":"CO2 fractional laser","q":"Who carries out the CO₂ fractional laser treatment?","w":"Your CO₂ fractional laser session is carried out by our highly trained and experienced team of laser specialists. For scar and stretch mark treatment, Helen will assess the area in detail at your consultation, discuss your goals and create a personalised plan.","src":"laserhq.co.uk/pages/c02-fractional-scar-and-stretchmark-removal-treatment","check":""},{"id":"pigmentation-after-treatment","cat":"Pigmentation removal","q":"What happens to the pigmentation after treatment and is there any downtime?","w":"Downtime is minimal. Treated areas may feel like mild sunburn for a few hours, with some temporary redness, swelling or sensitivity, and the pigment may darken before it flakes away over 5–7 days.","src":"laserhq.co.uk/pages/laser-pigmentation-removal","check":""},{"id":"pigmentation-sun-protection","cat":"Pigmentation removal","q":"Do I need to avoid the sun before and after pigmentation removal?","w":"Yes. Avoid direct sun for at least 6 weeks before and 4 weeks after treatment, and use SPF 50 on treated areas every day.","src":"laserhq.co.uk/pages/laser-pigmentation-removal","check":""},{"id":"pigmentation-aftercare","cat":"Pigmentation removal","q":"What aftercare do I need after pigmentation removal?","w":"Avoid hot baths, saunas, strenuous exercise and massage for 2–5 days. Wait until any redness or swelling has settled before wearing make-up, and don't pick at the darkened pigment while it flakes.","src":"laserhq.co.uk/pages/laser-pigmentation-removal","check":""},{"id":"veins-after-treatment","cat":"Thread veins","q":"What will my skin be like after thread vein removal, and what should I avoid?","w":"After treatment there's usually no need for recovery time. Some swelling, redness or mild bruising may occur but typically subsides within a few days. Avoid hot baths, saunas or intense exercise for 24-48 hours and make-up or perfumed products for 24 hours, and keep the skin well moisturised.","src":"laserhq.co.uk/pages/thread-vein-removal","check":""},{"id":"veins-sun-exposure","cat":"Thread veins","q":"How long do I need to stay out of the sun before and after thread vein removal?","w":"Please avoid sun exposure for three weeks before and three weeks after treatment. If you must be outdoors, wear a high-factor SPF sunscreen.","src":"laserhq.co.uk/pages/thread-vein-removal","check":""},{"id":"fungal-preparing","cat":"Fungal nail","q":"How do I prepare for fungal nail laser treatment?","w":"Before your appointment, make sure your nails are clean and free of nail polish. Trim your nails if needed, and follow the pre-care instructions provided during your consultation.","src":"laserhq.co.uk/pages/fungal-nail","check":""},{"id":"fungal-aftercare","cat":"Fungal nail","q":"What is the aftercare for fungal nail laser treatment?","w":"After your laser treatment, you may notice some mild redness or swelling, which typically resolves quickly. It's essential to follow the post-treatment care instructions provided by our practitioners, which may include keeping your feet clean and dry and avoiding tight footwear for a few days.","src":"laserhq.co.uk/pages/fungal-nail","check":""},{"id":"tattoo-after-treatment","cat":"Tattoo removal","q":"What happens to my skin after a tattoo removal session and is there aftercare?","w":"The area turns white straight away, and this fades within minutes to hours. Redness, bruising or blistering can follow and usually settles within a few days. You'll have an aftercare plan to follow as your tattoo fades between sessions.","src":"laserhq.co.uk/pages/laser-tattoo-removal","check":""},{"id":"facials-sunerase-downtime","cat":"Laser facials","q":"Is there any downtime or aftercare after a Sunerase™ treatment?","w":"After a Sunerase™ treatment your skin may appear slightly red or feel warm, similar to mild sunburn, which should subside within a few hours. Over the next week, you will notice some light flaking or peeling. We recommend applying sunscreen daily with at least factor 50spf, and waiting at least 6 weeks before and at least 4 weeks after treatment before any direct sun exposure.","src":"laserhq.co.uk/collections/sunerase-laser-treatments","check":""}],"qs":[{"id":"suitability-breastfeeding","cat":"Suitability","q":"Can I have laser hair removal while I'm breastfeeding?","d":"The laser hair removal page says to wait 3 months post-pregnancy \"whilst pregnant or breastfeeding\": what should Erica say to someone who is still breastfeeding?","helen":true},{"id":"suitability-antibiotics","cat":"Suitability","q":"Can I have laser hair removal while I'm taking antibiotics?","d":"What should Erica say when someone on antibiotics, or who has just finished a course, asks if they can have laser hair removal?","helen":true},{"id":"suitability-moles","cat":"Suitability","q":"Can I have laser hair removal if I have moles in the area?","d":"What should Erica say when someone has moles in the area they want laser hair removal on?","helen":true},{"id":"suitability-tattoos","cat":"Suitability","q":"Can I have laser hair removal over a tattoo?","d":"What should Erica say when someone has a tattoo in the area they want laser hair removal on?","helen":true},{"id":"suitability-medical-conditions","cat":"Suitability","q":"Can I have laser hair removal if I have a medical condition?","d":"What should Erica say when someone with a medical condition such as diabetes, epilepsy, keloid scarring or cold sores asks if they can have laser hair removal?","helen":true},{"id":"suitability-period","cat":"Suitability","q":"Can I have laser hair removal while I'm on my period?","d":"Can clients have laser hair removal, including intimate areas, while on their period, and is there anything they need to do?","helen":true},{"id":"suitability-injectables-and-peels","cat":"Suitability","q":"Can I have laser hair removal after Botox, fillers or a skin peel?","d":"How long after Botox, fillers or a skin peel should clients wait before laser hair removal on that area?","helen":true},{"id":"suitability-pill-hrt-menopause","cat":"Suitability","q":"Can I have laser hair removal if I'm on the pill, on HRT or going through the menopause?","d":"What should Erica say to a client on the pill, on HRT or going through the menopause who asks if they can have laser hair removal?","helen":true},{"id":"suitability-cancer-chemo","cat":"Suitability","q":"Can I have treatment if I've had cancer or I'm having chemotherapy?","d":"What should Erica say to a client who has had cancer, or is having chemotherapy or radiotherapy?","helen":true},{"id":"suitability-pacemaker-implants","cat":"Suitability","q":"Can I have laser if I have a pacemaker or a metal implant?","d":"What should Erica say to a client with a pacemaker, or with metal plates, pins or implants near the area?","helen":true},{"id":"suitability-spots-acne","cat":"Suitability","q":"Can I have laser on skin with spots or active acne?","d":"Can a client be treated over spots or active acne, and what should Erica say?","helen":true},{"id":"suitability-change-in-health","cat":"Suitability","q":"I've started new medication or found out I'm pregnant since my last session, what do I do?","d":"The terms ask clients to keep their medical information up to date. What should Erica say when a client tells us mid-course about new medication, a new condition or a pregnancy (this goes to a therapist today)?","helen":true},{"id":"before-hair-for-patch-test","cat":"Before treatment","q":"Should I shave or leave the hair to grow before my consultation and patch test?","d":"Should clients shave the area or leave some hair growth for the consultation and patch test?","helen":true},{"id":"before-piercings-jewellery","cat":"Before treatment","q":"Do I need to take my piercings or jewellery off?","d":"Do clients need to take out piercings or take off jewellery in or near the area being treated?","helen":true},{"id":"before-prescription-creams","cat":"Before treatment","q":"Do I need to stop my prescription creams before treatment?","d":"The blog says to tell us about prescription medication at the consultation. Do clients need to stop prescription creams (steroid cream, hydroquinone, antibiotic gel) before treatment, and for how long?","helen":true},{"id":"aftercare-deodorant-make-up-perfume","cat":"Aftercare","q":"How soon after laser hair removal can I use deodorant, make-up or perfumed products?","d":"How soon after a laser hair removal session can clients use deodorant, make-up or perfumed products on the treated area?","helen":true},{"id":"aftercare-back-to-work","cat":"Aftercare","q":"Can I go straight back to work afterwards, is there any downtime?","d":"The men's blog says there's no downtime and most clients are back at their desk or the gym the same day, but our aftercare answer says no gym for 24 to 48 hours. Which is right, and can clients go straight back to work?","helen":true},{"id":"aftercare-itchy-bumps","cat":"Aftercare","q":"I've got itchy little bumps after my session, is that normal?","d":"The side-effects blog mentions tingling, slight discomfort and redness that passes in an hour or two. What should Erica say about itching or small bumps after a session (this goes to a therapist today)?","helen":true},{"id":"aftercare-massage-facial","cat":"Aftercare","q":"Can I have a massage or a facial after laser?","d":"How long after laser hair removal should a client wait before a massage, facial or other spa treatment on the area?","helen":true},{"id":"aftercare-tight-clothing","cat":"Aftercare","q":"Can I wear tight leggings or gym kit after treatment?","d":"Should clients avoid tight clothing after treatment, and for how long?","helen":true},{"id":"hair-how-much-hair-removed","cat":"Laser hair removal","q":"How much of the hair will laser hair removal get rid of?","d":"How much hair is removed: the laser hair removal, men's and PCOS pages say \"80-100%\", the hirsutism page says \"up to 90%\" and the Newcastle page says \"99% hair-free forever\". Which figure, if any, should Erica give?","helen":true},{"id":"hair-intimate-areas-men","cat":"Laser hair removal","q":"Do you offer intimate laser hair removal for men?","d":"Do we offer intimate laser hair removal for men, and at every clinic?","helen":false},{"id":"hair-grow-back-thicker","cat":"Laser hair removal","q":"Will my hair grow back thicker or darker after laser?","d":"What should Erica say to a client who asks whether laser can make hair grow back thicker, darker or in greater amounts?","helen":true},{"id":"hair-eye-protection","cat":"Laser hair removal","q":"Do I get eye protection during treatment?","d":"The terms mention eye shields for eyeliner removal only. What eye protection do clients wear for laser hair removal and other treatments?","helen":true},{"id":"hair-missed-session-gap","cat":"Laser hair removal","q":"What if I miss a session or leave a long gap, do I have to start again?","d":"The blog says skipping sessions makes treatment less effective. If a client has missed sessions or left a long gap, do they start again, need a new patch test, or carry on?","helen":true},{"id":"co2-sun","cat":"CO2 fractional laser","q":"How long do I need to avoid the sun after CO₂ fractional laser?","d":"Sun after CO₂: the CO₂ Fractional Laser Treatment page says avoid direct sun completely for the first 14 days and take care for weeks 2–6, while the CO₂ Fractional Scar and Stretchmark page says absolutely no direct sun exposure for the first four weeks. Which should Erica say?","helen":true},{"id":"co2-skin-types","cat":"CO2 fractional laser","q":"Is CO₂ fractional laser suitable for all skin types?","d":"CO₂ and skin type: the CO₂ Fractional Laser Treatment page says CO₂ is suitable for skin types 1–3, while the CO₂ Fractional Scar and Stretchmark page says skin types 1 to 4 (a 2025 blog post also says 1–4). Which should Erica say?","helen":true},{"id":"tattoo-scarring","cat":"Tattoo removal","q":"Will laser tattoo removal leave a scar?","d":"Can laser tattoo removal leave a scar, and what should Erica say when a client asks?","helen":true},{"id":"facials-fractional","cat":"Laser facials","q":"What is the fractional laser facial?","d":"Is the 'Fractional Laser Facial' in the 2025 blog post (Manchester and Liverpool) still offered, and is it the same treatment as today's CO₂ or Baby CO₂?","helen":false},{"id":"facials-clinics","cat":"Laser facials","q":"Which clinics offer carbon laser facials and Sunerase™?","d":"Which clinics offer carbon laser facials and which offer Sunerase™ (the website text lists carbon facials only on the Liverpool and Newcastle pages, and Sunerase™ only on the Manchester, Liverpool and Newcastle pages)?","helen":false},{"id":"consult-length","cat":"Consultation and patch test","q":"How long does the consultation and patch test take?","d":"How long does a consultation and patch test appointment usually take?","helen":false},{"id":"consult-repeat-after-break","cat":"Consultation and patch test","q":"Do I need a new patch test if I have been treated with you before?","d":"Does a returning client need a new patch test after a break from treatment, and after how long?","helen":false},{"id":"consult-repeat-new-area","cat":"Consultation and patch test","q":"Do I need another patch test to start a new area or a different treatment?","d":"Does an existing client need a new patch test to start a new area or a different treatment?","helen":false},{"id":"consult-repeat-different-clinic","cat":"Consultation and patch test","q":"Do I need a new patch test to be treated at a different clinic?","d":"If a client had their patch test at one clinic, do they need another one to be treated at a different clinic?","helen":false},{"id":"booking-two-treatments","cat":"Booking","q":"Can I have two different treatments in the same appointment?","d":"Can a client have two different treatments (for example tattoo removal and hair removal) in the same appointment?","helen":false},{"id":"booking-named-therapist","cat":"Booking","q":"Can I book with a particular therapist?","d":"Can a client ask for a particular therapist, and how do we handle it?","helen":false},{"id":"booking-how-soon","cat":"Booking","q":"How soon can I get an appointment?","d":"What should Erica say when a client asks how soon they can be seen?","helen":false},{"id":"booking-appointment-length","cat":"Booking","q":"How long does a treatment appointment take?","d":"How long does a laser hair removal appointment usually take? The website gives times for tattoo removal, thread veins and CO2, but not for hair removal.","helen":false},{"id":"booking-what-to-bring","cat":"Booking","q":"What do I need to bring to my appointment?","d":"What should a client bring to their consultation or appointment?","helen":false},{"id":"booking-two-people","cat":"Booking","q":"Can two of us book our appointments together?","d":"Can two people (for example friends or a couple) book their appointments together at the same time?","helen":false},{"id":"booking-walk-ins","cat":"Booking","q":"Can I come in without an appointment?","d":"Do we take walk-ins, or does every visit need to be booked in advance?","helen":false},{"id":"pay-methods","cat":"Prices and paying","q":"What payment methods do you accept?","d":"Which payment methods do we take in clinic and online (card, cash, Apple Pay, Klarna, Clearpay)?","helen":false},{"id":"pay-voucher-buy","cat":"Prices and paying","q":"Can I buy a gift voucher?","d":"Do we sell gift vouchers, and how does a client buy one?","helen":false},{"id":"pay-discount-student-nhs","cat":"Prices and paying","q":"Do you offer a student or NHS discount?","d":"Do we give any standing discount (students, NHS, Blue Light, armed forces), and if so how much?","helen":false},{"id":"offer-model-prices","cat":"Offers","q":"Do you offer discounted treatments for models?","d":"Do we ever offer discounted treatments for models on academy training days, and how should someone ask?","helen":false},{"id":"clinics-newcastle-getting-there","cat":"Clinics","q":"Is there parking near the Newcastle clinic, and how do I get there by public transport? (Newcastle)","d":"Is there parking at or near the Newcastle clinic, and what is the nearest station or tram stop?","helen":false},{"id":"clinics-accessibility","cat":"Clinics","q":"Do your clinics have step-free access?","d":"Which of the five clinics have step-free access (no stairs, or a lift), and which do not?","helen":false},{"id":"clinics-course-at-another-clinic","cat":"Clinics","q":"Can I use a course I bought at one clinic at a different clinic?","d":"Can a client use a course bought at one clinic at another clinic? (The website only says this for Black Friday courses.)","helen":false},{"id":"clinics-therapist-gender","cat":"Clinics","q":"Can I ask for a female therapist?","d":"Do we have both male and female therapists, and can a client ask for a female therapist at every clinic?","helen":false},{"id":"policy-clinic-cancels","cat":"Policies","q":"What happens if you cancel or move my appointment?","d":"The terms say LaserHQ may cancel or reschedule where necessary. What happens to the client's deposit, and what should Erica say, when we cancel or move an appointment?","helen":false}]};
+
+let S = { who: '', health: {}, qs: {}, email: '', sent: '' };
+try { S = Object.assign(S, JSON.parse(localStorage.getItem(KEY) || '{}')); } catch (e) {}
+['health', 'qs'].forEach(k => { S[k] = S[k] || {}; });
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
+const $ = (s, el = document) => el.querySelector(s);
+const $$ = (s, el = document) => [...el.querySelectorAll(s)];
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+let showAll = false, showHealth = false;
+const mine = who => showAll || !S.who || who.includes(S.who);
+
+function renderHealth() {
+  const vis = showHealth || mine(['Helen']);
+  $('#health').hidden = !vis;
+  $('[data-notyou="health"]').hidden = vis;
+  $('[data-qnum]').textContent = vis ? '2' : '1';
+  $('[data-hcount]').textContent = DATA.health.length;
+  $('a[data-part="health"]').closest('li').hidden = !vis;
+  $('[data-hsub]').textContent = `${DATA.health.length} answers in LaserHQ’s own words, from your website. Erica won’t send any of them until you say yes. Until then, she passes the question to the team.`;
+  const YN = [['yes', 'g', 'Yes, send it'], ['change', 'a', 'Change it']];
+  let cat = '';
+  $('#hlist').innerHTML = DATA.health.map((h, i) => {
+    const a = S.health[h.id] || {};
+    const head = h.cat !== cat ? `<div class="grp">${esc(cat = h.cat)}</div>` : '';
+    return `${head}<article class="card q" data-h="${h.id}">
+      <div class="ch"><div class="num">${i + 1}</div><div><h3 class="ct">${esc(h.q)}</h3></div></div>
+      <blockquote>${esc(h.w)}${h.src ? `<span class="src">From <a href="https://${esc(h.src)}" target="_blank" rel="noopener">${esc(h.src)}</a></span>` : ''}</blockquote>
+      ${h.check ? `<p class="chk">To check: ${esc(h.check)}</p>` : ''}
+      <div class="chips">${YN.map(([k, c, l]) => `<button type="button" class="chip ${c}" data-a="${k}" aria-pressed="${a.a === k}"><span class="d"></span>${l}</button>`).join('')}</div>
+      <textarea data-note rows="1" placeholder="${a.a === 'change' ? 'How should it say it?' : 'Anything to add? (optional)'}">${esc(a.note || '')}</textarea>
+    </article>`;
+  }).join('');
+  $$('#hlist .card').forEach(card => {
+    const id = card.dataset.h, get = () => (S.health[id] = S.health[id] || {});
+    $$('[data-a]', card).forEach(b => b.addEventListener('click', () => {
+      const a = get(); a.a = a.a === b.dataset.a ? '' : b.dataset.a;
+      $$('[data-a]', card).forEach(x => x.setAttribute('aria-pressed', x.dataset.a === a.a));
+      const t = $('[data-note]', card); t.placeholder = a.a === 'change' ? 'How should it say it?' : 'Anything to add? (optional)';
+      if (a.a === 'change') t.focus();
+      save(); progress();
+    }));
+    $('[data-note]', card).addEventListener('input', e => { get().note = e.target.value; save(); });
+  });
+}
+
+const qWho = q => q.helen ? ['Helen'] : ['Vic'];
+function renderQs() {
+  const vis = DATA.qs.filter(q => mine(qWho(q)));
+  $('[data-qsub]').innerHTML = (S.who && !showAll ? `${S.who}, ${vis.length} of these are yours${S.who === 'Helen' ? ' (the health and treatment ones)' : ''}. ` : '') +
+    'Clients ask these, and the website doesn’t say (or says it two ways). Write the answer the way you’d say it to a client. A few words is fine, and skip any you’re not sure of.';
+  const sa = $('[data-showall]');
+  sa.hidden = !S.who;
+  sa.textContent = showAll ? `Show only ${S.who}’s questions` : 'Show everyone’s questions';
+  let cat = '', html = '';
+  vis.forEach((q, i) => {
+    if (q.cat !== cat) { cat = q.cat; html += `<div class="grp">${esc(cat)}</div>`; }
+    html += `<article class="card q" data-q="${q.id}">
+      <div class="ch"><div class="num">${i + 1}</div><div><h3 class="ct">${esc(q.q)}</h3>
+        <div class="tags"><span class="tag${q.helen ? '' : ' v'}">${q.helen ? 'Helen' : 'Vic'}</span></div>
+        <p class="qd">${esc(q.d)}</p></div></div>
+      <textarea data-note rows="2" placeholder="Your answer">${esc((S.qs[q.id] || {}).note || '')}</textarea>
+    </article>`;
+  });
+  $('#qlist').innerHTML = html;
+  $$('#qlist .card').forEach(card => {
+    const id = card.dataset.q;
+    $('[data-note]', card).addEventListener('input', e => { (S.qs[id] = S.qs[id] || {}).note = e.target.value; save(); progress(); });
+  });
+}
+
+function progress() {
+  const health = (showHealth || mine(['Helen'])) ? DATA.health : [], hA = health.filter(h => (S.health[h.id] || {}).a).length;
+  const qs = DATA.qs.filter(q => mine(qWho(q))), qA = qs.filter(q => ((S.qs[q.id] || {}).note || '').trim()).length;
+  const done = hA + qA, tot = health.length + qs.length;
+  $('#progt').textContent = `${done} of ${tot} answered`;
+  $('#progi').style.width = Math.round(100 * done / Math.max(tot, 1)) + '%';
+  $('[data-count="health"]').textContent = `${hA} of ${health.length}`;
+  $('[data-count="qs"]').textContent = `${qA} of ${qs.length}`;
+}
+
+function renderAll() { renderHealth(); renderQs(); progress(); }
+function setWho(w) {
+  S.who = S.who === w ? '' : w; showAll = false; showHealth = false; save();
+  $$('.whob').forEach(b => b.setAttribute('aria-pressed', b.dataset.who === S.who));
+  renderAll();
+}
+
+const LABEL = { yes: 'Yes, send it', change: 'Change it' };
+function payload() {
+  const rows = [];
+  DATA.health.forEach((h, i) => {
+    const a = S.health[h.id];
+    if (!a || !(a.a || a.note)) return;
+    rows.push({ section: 'Health', item: `${i + 1}. ${h.q} [${h.id}]`, answer: LABEL[a.a] || '', by: '', note: a.note || '' });
+  });
+  DATA.qs.forEach((q, i) => {
+    const a = S.qs[q.id];
+    if (!a || !(a.note || '').trim()) return;
+    rows.push({ section: 'Question', item: `${i + 1}. ${q.q} [${q.id}]`, answer: a.note.trim(), by: '', note: '' });
+  });
+  return { from: S.who || 'Not given', email: S.email || '', rows, hp: $('#hp').value, page: 'laserhq-answers-r2' };
+}
+
+function asText(p) {
+  let sec = '';
+  return `LaserHQ answers (round 2) from ${p.from}${p.email ? ' (' + p.email + ')' : ''}\n` + p.rows.map(r => {
+    const head = r.section !== sec ? `\n== ${(sec = r.section).toUpperCase()} ==\n` : '';
+    return `${head}${r.item}\n   ${r.answer || '(no answer)'}${r.note ? '\n   Note: ' + r.note : ''}`;
+  }).join('\n');
+}
+
+async function send() {
+  const st = $('#status'), go = $('#go');
+  const p = payload();
+  if (!S.who) { st.className = 'status bad'; st.textContent = 'Tap “I’m Helen” or “I’m Vic” at the top first.'; window.scrollTo({ top: 0, behavior: 'smooth' }); return; }
+  if (!p.rows.length) { st.className = 'status bad'; st.textContent = 'Nothing to send yet. Tap an answer first.'; return; }
+  if (!ENDPOINT) {
+    const text = asText(p), subject = encodeURIComponent('LaserHQ answers (round 2) from ' + p.from);
+    const full = 'mailto:tom@withtomoni.com?subject=' + subject + '&body=' + encodeURIComponent(text);
+    if (full.length < 7000) {
+      location.href = full;
+      st.className = 'status ok'; st.textContent = 'Your email app should open with your answers in it. Press Send there.';
+      return;
+    }
+    // Too long for an email link: copy the answers, open a short email, and ask for a paste.
+    let copied = false;
+    try { await navigator.clipboard.writeText(text); copied = true; } catch (e) {}
+    if (copied) {
+      location.href = 'mailto:tom@withtomoni.com?subject=' + subject + '&body=' + encodeURIComponent('My answers are below.\n\n');
+      st.className = 'status ok'; st.textContent = 'Your answers are copied. In the email that opens, press and hold (or right-click), choose Paste, then Send.';
+    } else {
+      st.className = 'status bad'; st.textContent = 'That’s a lot of answers for one email. Send what you have in two goes, or message Tom on WhatsApp.';
+    }
+    return;
+  }
+  go.disabled = true; go.textContent = 'Sending…'; st.className = 'status'; st.textContent = '';
+  try {
+    const r = await fetch(ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(p) });
+    const j = await r.json();
+    if (!j.ok) throw new Error(j.error || 'not saved');
+    S.sent = new Date().toISOString(); save();
+    st.className = 'status ok'; st.textContent = `Sent to Tom ✓ ${new Date(S.sent).toLocaleString('en-GB', { weekday: 'short', hour: '2-digit', minute: '2-digit' })}. Thank you!`;
+  } catch (e) {
+    st.className = 'status bad'; st.textContent = 'That didn’t send. Check your internet and try again, or message Tom on WhatsApp.';
+  } finally { go.disabled = false; go.textContent = 'Send to Tom'; }
+}
+
+$$('.whob').forEach(b => b.addEventListener('click', () => setWho(b.dataset.who)));
+$$('.whob').forEach(b => b.setAttribute('aria-pressed', b.dataset.who === S.who));
+$('[data-showall]').addEventListener('click', () => { showAll = !showAll; renderAll(); });
+$('[data-showpart="health"]').addEventListener('click', () => { showHealth = true; renderHealth(); progress(); $('#health').scrollIntoView({ behavior: 'smooth' }); });
+$('#email').value = S.email || '';
+$('#email').addEventListener('input', e => { S.email = e.target.value.trim(); save(); });
+$('#go').addEventListener('click', send);
+renderAll();
+if (S.sent) { const st = $('#status'); st.className = 'status ok'; st.textContent = `Last sent to Tom ${new Date(S.sent).toLocaleString('en-GB', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' })}. Change anything and send again.`; }
+</script>
+</body>
+</html>
